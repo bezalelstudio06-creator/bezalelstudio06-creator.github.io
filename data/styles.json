@@ -1,0 +1,2135 @@
+{
+ "version": "1.0",
+ "brand": "BEZALEL STUDIO",
+ "updated": "2026-12-04",
+ "usage": "One object per style. 'ai.mandatory' must appear in a generated design, 'ai.optional' may appear, 'ai.prohibited' must not appear. Never mix two styles unless the user explicitly asks for a hybrid; when they do, take architecture from the first style and furniture/decor from the second, and drop items that appear in the other style's 'ai.prohibited'. 'prompt'/'negative_prompt' are ready-made strings for image-generation models.",
+ "room_defaults": {
+  "type": "living room",
+  "camera": "eye level 1.3 m, 20-24 mm lens, two-point perspective",
+  "render": "photorealistic, natural daylight + interior lights on"
+ },
+ "styles": [
+  {
+   "id": "modern",
+   "name": "Modern",
+   "name_ar": "مودرن",
+   "tagline_ar": "خطوط نظيفة، دفء خشب، وإضاءة مخفية",
+   "summary_ar": "مساحة هادئة بخطوط مستقيمة وألوان محايدة دافئة، خشب داكن وأسطح لامعة، مع إضاءة مخفية في السقف.",
+   "definition": "A clean-lined, uncluttered interior rooted in 20th-century modernism: rectilinear forms, honest materials, neutral warm palette and integrated lighting. Every element is functional; ornament comes from material contrast, not decoration.",
+   "philosophy": [
+    "Form follows function",
+    "Horizontal emphasis and visual calm",
+    "Ornament replaced by material contrast (wood vs stone vs metal)",
+    "Open, flowing space with defined zones"
+   ],
+   "architecture": {
+    "lines": "straight, orthogonal, crisp edges",
+    "geometry": "rectangles and slabs; occasional single circle (round table)",
+    "proportions": "low and long; furniture well below window head height",
+    "symmetry": "balanced asymmetry",
+    "spatial": "open plan, large uninterrupted glazing, flush details, shadow gaps instead of trims"
+   },
+   "furniture": {
+    "shapes": "boxy, low-profile, track or square arms",
+    "materials": "tight-upholstered fabric or leather, walnut/oak, black or brushed metal, marble or sintered stone tops",
+    "colors": "greige, warm white, charcoal, one cognac or camel accent",
+    "proportions": "seat height 40-43 cm, slim visible legs or plinth base",
+    "typical_pieces": [
+     "3-seat track-arm sofa",
+     "slim lounge chair in cognac leather",
+     "round black marble coffee table",
+     "arc floor lamp",
+     "slim metal side table"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Warm white",
+      "hex": "#E7E1D7"
+     },
+     {
+      "name": "Greige",
+      "hex": "#CFC8BC"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Walnut",
+      "hex": "#7C5A3E"
+     },
+     {
+      "name": "Charcoal",
+      "hex": "#2B2B2B"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Cognac",
+      "hex": "#8E5532"
+     },
+     {
+      "name": "Brushed brass",
+      "hex": "#C9A24D"
+     }
+    ]
+   },
+   "flooring": [
+    "large-format marble-look porcelain 60x120 or 120x120, satin to polished, thin light grout",
+    "alternatives: polished concrete, wide oak planks"
+   ],
+   "walls": [
+    "smooth matte paint in warm white/greige",
+    "feature wall of vertical walnut slats or bookmatched stone behind the sofa or TV",
+    "flush skirting painted wall colour"
+   ],
+   "ceilings": [
+    "gypsum perimeter drop ceiling with recessed warm LED cove",
+    "small round recessed downlights in the band",
+    "flat white central field"
+   ],
+   "lighting": {
+    "general": "warm 2700-3000K LED cove light washing the ceiling",
+    "task": "arc floor lamp over the sofa, slim reading light",
+    "accent": "downlights grazing the slat wall, picture light",
+    "fixtures": [
+     "linear black LED pendant",
+     "arc lamp with black dome",
+     "recessed round downlights"
+    ]
+   },
+   "materials": {
+    "wood": "walnut or smoked oak, straight grain",
+    "stone": "light marble-look porcelain floor, black marble table top",
+    "metal": "matte black, small brushed-brass touches",
+    "glass": "large clear glazing with slim black aluminium frames",
+    "fabrics": "tight woven fabric, cognac leather, sheer linen curtains"
+   },
+   "decor": [
+    "one large abstract canvas in black/beige/cognac",
+    "few sculptural ceramics",
+    "books stacked on the coffee table",
+    "single large indoor tree (fiddle-leaf fig)",
+    "sheer full-height curtains"
+   ],
+   "arrangement": [
+    "sofa centered on the feature wall",
+    "rug anchors the seating group, front legs on the rug",
+    "coffee table 40-45 cm from the sofa",
+    "lounge chair angled toward the sofa",
+    "clear circulation 90 cm+"
+   ],
+   "signature": [
+    "walnut slat feature wall",
+    "cove-lit gypsum ceiling",
+    "low track-arm sofa",
+    "black + walnut + greige contrast",
+    "large-format porcelain floor"
+   ],
+   "avoid": [
+    "carved or turned legs",
+    "crown moldings and wall panel frames",
+    "busy patterns",
+    "crystal chandeliers",
+    "rustic distressed wood",
+    "saturated multicolour palettes"
+   ],
+   "ai": {
+    "mandatory": [
+     "straight clean lines",
+     "neutral warm palette with one warm accent",
+     "integrated cove or recessed lighting",
+     "low-profile upholstered sofa",
+     "uncluttered surfaces",
+     "large windows or glazing"
+    ],
+    "optional": [
+     "wood slat or stone feature wall",
+     "arc floor lamp",
+     "linear pendant",
+     "one statement artwork",
+     "indoor tree"
+    ],
+    "prohibited": [
+     "ornamental moldings",
+     "tufting",
+     "gilded finishes",
+     "heavy drapes with tie-backs",
+     "visible clutter",
+     "industrial exposed ducts"
+    ],
+    "material_combinations": [
+     [
+      "walnut",
+      "greige fabric",
+      "black metal",
+      "light porcelain"
+     ],
+     [
+      "smoked oak",
+      "black marble",
+      "cognac leather"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "track-arm sofa",
+      "cognac leather lounge chair",
+      "round marble coffee table",
+      "arc floor lamp"
+     ]
+    ],
+    "lighting_configurations": [
+     "perimeter LED cove + 4-6 recessed downlights + linear pendant over the table + floor lamp beside sofa"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#E7E1D7",
+      "accent": "#8E5532"
+     },
+     {
+      "primary": "#CFC8BC",
+      "accent": "#2B2B2B"
+     },
+     {
+      "primary": "#E7E1D7",
+      "accent": "#7C5A3E"
+     }
+    ]
+   },
+   "vs": {
+    "contemporary": "Modern is rectilinear and rooted in mid-century modernism; Contemporary is curvier, softer and follows current trends.",
+    "minimalist": "Modern allows warm accents, wood feature walls and decor; Minimalist removes almost everything."
+   },
+   "prompt": "modern living room, low track-arm sofa in greige fabric, walnut vertical slat feature wall, gypsum ceiling with warm LED cove light, large-format light marble porcelain floor, round black marble coffee table, cognac leather lounge chair, black arc floor lamp, linear pendant, sheer curtains, large window with slim black frames, warm neutral palette, photorealistic interior render",
+   "negative_prompt": "ornate moldings, chandelier with crystals, carved wood, tufted sofa, clutter, exposed brick, rustic beams, bright saturated colours"
+  },
+  {
+   "id": "contemporary",
+   "name": "Contemporary",
+   "name_ar": "كونتمبوراري",
+   "tagline_ar": "منحنيات ناعمة وخامات طبيعية بروح اليوم",
+   "summary_ar": "أشكال منحنية وأقمشة بوكليه وألوان ترابية دافئة، تجاليد مضلّعة وإضاءة نحتية — أحدث اتجاهات التصميم.",
+   "definition": "The design language of right now: soft curves, organic silhouettes, tactile natural materials and warm earthy neutrals. It evolves with trends while keeping a calm, gallery-like base.",
+   "philosophy": [
+    "Comfort and touch over strict geometry",
+    "Organic, sculptural forms",
+    "Warm neutrals layered with texture",
+    "Pieces chosen like art objects"
+   ],
+   "architecture": {
+    "lines": "mix of straight architecture and curved furniture",
+    "geometry": "arcs, pebbles, cylinders, rounded corners",
+    "proportions": "generous, low, deep seating",
+    "symmetry": "relaxed asymmetry",
+    "spatial": "open, airy, sculptural focal pieces"
+   },
+   "furniture": {
+    "shapes": "curved or crescent sofas, tub chairs, pebble and drum tables",
+    "materials": "boucle, velvet, travertine, walnut, bronze",
+    "colors": "ivory, oat, sand, terracotta accent",
+    "proportions": "deep seats, low backs, plinth bases",
+    "typical_pieces": [
+     "curved boucle sofa",
+     "terracotta velvet tub chair",
+     "nesting travertine and walnut tables",
+     "globe-cluster pendant"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Ivory",
+      "hex": "#EEE7DC"
+     },
+     {
+      "name": "Sand",
+      "hex": "#DCD2C5"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Travertine",
+      "hex": "#D9C9B0"
+     },
+     {
+      "name": "Mocha",
+      "hex": "#6E4E36"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Terracotta",
+      "hex": "#B86F4C"
+     },
+     {
+      "name": "Bronze",
+      "hex": "#5A4632"
+     }
+    ]
+   },
+   "flooring": [
+    "large travertine-look or warm stone porcelain, honed",
+    "microcement in sand tones",
+    "wide light oak"
+   ],
+   "walls": [
+    "microcement or textured warm plaster",
+    "fluted / reeded panels behind the sofa",
+    "soft arches and rounded corners"
+   ],
+   "ceilings": [
+    "cove-lit gypsum ceiling",
+    "occasional curved gypsum features"
+   ],
+   "lighting": {
+    "general": "warm cove and indirect light",
+    "task": "column floor lamp with linen shade",
+    "accent": "sculptural pendants (opal globe clusters)",
+    "fixtures": [
+     "globe cluster pendant",
+     "linen column lamp",
+     "bronze details"
+    ]
+   },
+   "materials": {
+    "wood": "walnut, oak",
+    "stone": "travertine, limestone",
+    "metal": "bronze, brushed brass",
+    "glass": "opal glass globes",
+    "fabrics": "boucle, velvet, linen"
+   },
+   "decor": [
+    "arch or circle abstract art",
+    "sculptural ceramics",
+    "olive tree in terracotta pot",
+    "organic bowls"
+   ],
+   "arrangement": [
+    "curved sofa forms a conversational arc",
+    "tables clustered (nesting)",
+    "one bold accent chair facing the sofa"
+   ],
+   "signature": [
+    "curved boucle sofa",
+    "fluted wall panel",
+    "travertine",
+    "globe cluster pendant",
+    "terracotta accent"
+   ],
+   "avoid": [
+    "hard boxy everything",
+    "cold grey palettes",
+    "classic ornament",
+    "industrial raw finishes",
+    "busy patterns"
+   ],
+   "ai": {
+    "mandatory": [
+     "curved/organic furniture",
+     "warm earthy neutrals",
+     "tactile textures (boucle, travertine)",
+     "sculptural lighting"
+    ],
+    "optional": [
+     "fluted panels",
+     "microcement walls",
+     "arched shapes",
+     "terracotta accents"
+    ],
+    "prohibited": [
+     "tufted classic sofas",
+     "crystal chandeliers",
+     "exposed brick",
+     "rustic beams"
+    ],
+    "material_combinations": [
+     [
+      "boucle",
+      "travertine",
+      "walnut",
+      "bronze"
+     ],
+     [
+      "microcement",
+      "oak",
+      "linen"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "curved sofa",
+      "tub chair",
+      "nesting tables",
+      "column floor lamp"
+     ]
+    ],
+    "lighting_configurations": [
+     "cove light + globe cluster pendant + linen floor lamp"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#EEE7DC",
+      "accent": "#B86F4C"
+     },
+     {
+      "primary": "#DCD2C5",
+      "accent": "#6E4E36"
+     }
+    ]
+   },
+   "vs": {
+    "modern": "Contemporary replaces Modern's straight lines with curves and swaps black accents for bronze/terracotta."
+   },
+   "prompt": "contemporary living room, curved ivory boucle sofa, fluted wall panel, microcement walls, travertine nesting coffee tables, terracotta velvet tub chair, opal glass globe cluster pendant, warm sand palette, olive tree, cove lighting, photorealistic",
+   "negative_prompt": "boxy sofa, black and white contrast, crystal chandelier, moldings, exposed brick, clutter"
+  },
+  {
+   "id": "minimalist",
+   "name": "Minimalist",
+   "name_ar": "مينيمال",
+   "tagline_ar": "أقل عناصر… أكبر إحساس بالمساحة",
+   "summary_ar": "كل عنصر له وظيفة، تخزين مخفي، ألوان فاتحة جداً وأسطح نظيفة بدون زحمة — هدوء كامل.",
+   "definition": "A reduction to essentials: very few pieces, almost no decoration, hidden storage and monochrome light surfaces. Space, light and proportion are the design.",
+   "philosophy": [
+    "Less but better",
+    "Every object must earn its place",
+    "Visual silence",
+    "Light and void as materials"
+   ],
+   "architecture": {
+    "lines": "pure straight lines, no trims",
+    "geometry": "planes and volumes",
+    "proportions": "low furniture, high empty walls",
+    "symmetry": "calm, often near-symmetric",
+    "spatial": "maximum empty floor, flush handle-less storage, shadow gaps"
+   },
+   "furniture": {
+    "shapes": "block-like, floating or plinth-based",
+    "materials": "plain woven fabric, matte lacquer, stone",
+    "colors": "white, off-white, pale grey",
+    "proportions": "low, long, minimal legs",
+    "typical_pieces": [
+     "low block sofa",
+     "monolithic stone coffee table",
+     "one lounge chair"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Snow",
+      "hex": "#F1EFEA"
+     },
+     {
+      "name": "Bone",
+      "hex": "#E6E2DA"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Concrete",
+      "hex": "#CBC7C0"
+     },
+     {
+      "name": "Pale stone",
+      "hex": "#ECE9E3"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Black",
+      "hex": "#2A2826"
+     }
+    ]
+   },
+   "flooring": [
+    "light polished concrete or seamless microcement",
+    "large plain porcelain with minimal joints"
+   ],
+   "walls": [
+    "flat matte white",
+    "flush full-height handle-less cabinets with 5 mm shadow gaps",
+    "no art or one tone-on-tone piece"
+   ],
+   "ceilings": [
+    "flat seamless ceiling",
+    "recessed linear slot light"
+   ],
+   "lighting": {
+    "general": "recessed linear slot lights, daylight",
+    "task": "hidden or very discreet",
+    "accent": "grazing light on one wall",
+    "fixtures": [
+     "linear recessed slot",
+     "no visible pendants"
+    ]
+   },
+   "materials": {
+    "wood": "pale oak used sparingly",
+    "stone": "white stone, light concrete",
+    "metal": "almost none, matte black if any",
+    "glass": "frameless glazing",
+    "fabrics": "plain linen/cotton, no patterns"
+   },
+   "decor": [
+    "one bowl or one branch in a vase",
+    "one tone-on-tone artwork at most"
+   ],
+   "arrangement": [
+    "very few pieces centred in the room",
+    "wide clear circulation",
+    "nothing on the floor that isn't furniture"
+   ],
+   "signature": [
+    "empty surfaces",
+    "white monochrome",
+    "slot lighting",
+    "monolithic coffee table"
+   ],
+   "avoid": [
+    "patterns",
+    "many accessories",
+    "visible cables/handles",
+    "multiple colours",
+    "ornament",
+    "gallery walls"
+   ],
+   "ai": {
+    "mandatory": [
+     "monochrome light palette",
+     "very few furniture pieces",
+     "no clutter",
+     "flush hidden storage or bare walls",
+     "recessed lighting"
+    ],
+    "optional": [
+     "single branch vase",
+     "one tone-on-tone artwork",
+     "one black accent object"
+    ],
+    "prohibited": [
+     "patterned rugs",
+     "plants in quantity",
+     "decorative pendants",
+     "moldings",
+     "wood slat walls"
+    ],
+    "material_combinations": [
+     [
+      "white plaster",
+      "light concrete",
+      "linen"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "low block sofa",
+      "stone block table",
+      "single lounge chair"
+     ]
+    ],
+    "lighting_configurations": [
+     "recessed linear slot + daylight only"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#F1EFEA",
+      "accent": "#2A2826"
+     }
+    ]
+   },
+   "vs": {
+    "modern": "Minimalist has no feature wall, no statement lamp and almost no decor.",
+    "japandi": "Minimalist is cool-white and object-less; Japandi is warm, wooden and handcrafted."
+   },
+   "prompt": "minimalist living room, white walls, light polished concrete floor, low white block sofa, monolithic stone coffee table, recessed linear slot light in ceiling, single branch in white vase, empty surfaces, soft daylight, photorealistic",
+   "negative_prompt": "clutter, plants, patterned rug, chandelier, wood slats, colours, decor"
+  },
+  {
+   "id": "modern_classic",
+   "name": "Modern Classic",
+   "name_ar": "نيو كلاسيك مودرن",
+   "tagline_ar": "فخامة الكلاسيك بهدوء المودرن",
+   "summary_ar": "بانوهات وكرانيش جبس رفيعة، باركيه سمكة، كنب أنيق بأرجل ذهبي، ونجفة مودرن — أناقة بدون مبالغة.",
+   "definition": "Classic elegance edited through a modern lens: slim wall moldings, cornices and herringbone parquet combined with tailored furniture, modern lighting and a soft neutral palette.",
+   "philosophy": [
+    "Elegance without excess",
+    "Classic architecture, modern furniture",
+    "Symmetry where it calms",
+    "Quality materials, restrained detail"
+   ],
+   "architecture": {
+    "lines": "straight with refined profiles",
+    "geometry": "framed rectangles (box moldings)",
+    "proportions": "tall, balanced",
+    "symmetry": "mostly symmetric",
+    "spatial": "formal but light"
+   },
+   "furniture": {
+    "shapes": "tailored, softly rounded, slim tapered metal legs",
+    "materials": "velvet, fine fabric, marble, brass",
+    "colors": "ivory, greige, sage or dusty blue accent",
+    "proportions": "medium-high backs, slim profiles",
+    "typical_pieces": [
+     "tailored sofa with roll arms and button back",
+     "velvet accent chair",
+     "round marble table on brass base",
+     "ring chandelier"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Ivory",
+      "hex": "#E9E2D6"
+     },
+     {
+      "name": "Greige",
+      "hex": "#DAD1C4"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Oak",
+      "hex": "#B48E63"
+     },
+     {
+      "name": "Calacatta",
+      "hex": "#EEEAE4"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Sage",
+      "hex": "#7D8B79"
+     },
+     {
+      "name": "Gold",
+      "hex": "#C9A24D"
+     }
+    ]
+   },
+   "flooring": [
+    "herringbone oak parquet",
+    "light marble with simple border"
+   ],
+   "walls": [
+    "box moldings (thin picture-frame panels) painted wall colour",
+    "cornice at ceiling line",
+    "tall skirting 12-15 cm"
+   ],
+   "ceilings": [
+    "gypsum cornice + modern cove light",
+    "no coffers"
+   ],
+   "lighting": {
+    "general": "cove light + recessed downlights",
+    "task": "table lamps on side tables",
+    "accent": "picture light",
+    "fixtures": [
+     "slim brass ring chandelier",
+     "ceramic table lamps"
+    ]
+   },
+   "materials": {
+    "wood": "oak herringbone",
+    "stone": "white marble",
+    "metal": "brushed brass/gold",
+    "glass": "clear",
+    "fabrics": "velvet, linen, fine weaves"
+   },
+   "decor": [
+    "landscape art in thin gold frame",
+    "white ceramic vases",
+    "books",
+    "white-potted plant"
+   ],
+   "arrangement": [
+    "sofa centred on the middle wall panel",
+    "pairs of side tables and lamps",
+    "rug with subtle border"
+   ],
+   "signature": [
+    "box moldings",
+    "herringbone parquet",
+    "ring chandelier",
+    "gold slim legs",
+    "sage/ivory palette"
+   ],
+   "avoid": [
+    "heavy carving",
+    "columns and pilasters",
+    "coffered ceilings",
+    "crystal overload",
+    "industrial and rustic finishes"
+   ],
+   "ai": {
+    "mandatory": [
+     "thin box wall moldings",
+     "neutral ivory/greige palette",
+     "modern chandelier or cove light",
+     "elegant upholstered furniture with metal legs"
+    ],
+    "optional": [
+     "herringbone floor",
+     "velvet accent chair",
+     "marble coffee table",
+     "cornice"
+    ],
+    "prohibited": [
+     "pilasters/columns",
+     "coffered ceilings",
+     "crystal multi-tier chandeliers",
+     "baroque carving",
+     "exposed brick"
+    ],
+    "material_combinations": [
+     [
+      "oak herringbone",
+      "ivory fabric",
+      "brass",
+      "white marble"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "tailored sofa",
+      "velvet accent chair",
+      "round marble table",
+      "brass side table + lamp"
+     ]
+    ],
+    "lighting_configurations": [
+     "cove + downlights + ring chandelier + 1-2 table lamps"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#E9E2D6",
+      "accent": "#7D8B79"
+     },
+     {
+      "primary": "#E9E2D6",
+      "accent": "#C9A24D"
+     }
+    ]
+   },
+   "vs": {
+    "neoclassical": "Modern Classic uses thin moldings, modern furniture and a ring chandelier; Neoclassical adds columns/pilasters, coffered ceilings, crystal, turned legs and strict symmetry."
+   },
+   "prompt": "modern classic living room, ivory walls with thin box moldings and cornice, herringbone oak parquet, tailored ivory sofa with gold tapered legs, sage velvet armchair, round white marble table on brass base, slim gold ring chandelier, cove lighting, elegant neutral palette, photorealistic",
+   "negative_prompt": "columns, pilasters, coffered ceiling, crystal chandelier, baroque, exposed brick, rustic"
+  },
+  {
+   "id": "neoclassical",
+   "name": "Neoclassical",
+   "name_ar": "نيو كلاسيك",
+   "tagline_ar": "تماثل، أعمدة، وكرانيش — فخامة كلاسيكية كاملة",
+   "summary_ar": "أعمدة وبيلاسترات، أسقف بالسقف المقسّم، رخام بإطار، نجفة كريستال وكنب كلاسيك بأرجل مخروطة — تماثل كامل.",
+   "definition": "Grand classical interior based on Greco-Roman proportion: strict symmetry, pilasters, deep cornices, coffered ceilings, paneled walls with chair rail, marble floors with borders and refined traditional furniture.",
+   "philosophy": [
+    "Order, proportion and symmetry",
+    "Architecture as ornament",
+    "Timeless luxury materials",
+    "Formal hierarchy around a centre axis"
+   ],
+   "architecture": {
+    "lines": "straight with classical profiles",
+    "geometry": "rectangles, circles, grids",
+    "proportions": "classical orders, tall ceilings",
+    "symmetry": "strict bilateral symmetry",
+    "spatial": "formal axis, mirrored furniture pairs"
+   },
+   "furniture": {
+    "shapes": "roll arms, button-tufted backs, turned/fluted legs",
+    "materials": "silk, damask, velvet, gilded wood, marble, glass and brass",
+    "colors": "cream, ivory, muted blue, gold",
+    "proportions": "taller backs, formal",
+    "typical_pieces": [
+     "tufted roll-arm sofa",
+     "pair of armchairs",
+     "glass and gold coffee table",
+     "crystal chandelier",
+     "ornate gilded mirror",
+     "pair of side tables with urn lamps"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Cream",
+      "hex": "#EEE7D9"
+     },
+     {
+      "name": "Ivory",
+      "hex": "#F2ECE1"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Marble",
+      "hex": "#F0EBE3"
+     },
+     {
+      "name": "Walnut border",
+      "hex": "#7A6A55"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Gold",
+      "hex": "#D4AF37"
+     },
+     {
+      "name": "Muted blue",
+      "hex": "#5D6F8B"
+     }
+    ]
+   },
+   "flooring": [
+    "polished marble with contrasting border/inlay",
+    "marble tiles 80x80"
+   ],
+   "walls": [
+    "full paneling with chair rail",
+    "pilasters with capitals flanking the focal wall",
+    "deep stepped cornice",
+    "tall skirting 18 cm"
+   ],
+   "ceilings": [
+    "coffered grid ceiling",
+    "deep cornice",
+    "central ceiling rose"
+   ],
+   "lighting": {
+    "general": "crystal chandelier as the centre",
+    "task": "pair of urn table lamps",
+    "accent": "wall sconces",
+    "fixtures": [
+     "multi-tier crystal chandelier",
+     "gilded sconces",
+     "urn lamps with pleated shades"
+    ]
+   },
+   "materials": {
+    "wood": "painted and gilded wood",
+    "stone": "white marble",
+    "metal": "gold leaf, polished brass",
+    "glass": "crystal",
+    "fabrics": "velvet drapes, damask, silk"
+   },
+   "decor": [
+    "large ornate gilded mirror",
+    "classical urns and vases",
+    "heavy drapes with sheers"
+   ],
+   "arrangement": [
+    "everything mirrored around the central axis",
+    "pairs of chairs, tables, lamps",
+    "chandelier over the centre of the seating"
+   ],
+   "signature": [
+    "pilasters",
+    "coffered ceiling",
+    "crystal chandelier",
+    "marble with border",
+    "strict symmetry"
+   ],
+   "avoid": [
+    "asymmetry",
+    "industrial materials",
+    "minimal bare walls",
+    "modern linear lighting",
+    "rustic wood"
+   ],
+   "ai": {
+    "mandatory": [
+     "strict symmetry",
+     "pilasters or columns",
+     "paneled walls with chair rail",
+     "coffered or deeply corniced ceiling",
+     "crystal chandelier",
+     "marble floor"
+    ],
+    "optional": [
+     "ornate mirror",
+     "heavy drapes",
+     "urns",
+     "gilded details"
+    ],
+    "prohibited": [
+     "linear LED pendants",
+     "exposed brick",
+     "concrete",
+     "boucle curved sofas",
+     "slat walls"
+    ],
+    "material_combinations": [
+     [
+      "marble",
+      "gold",
+      "velvet",
+      "crystal"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "tufted roll-arm sofa",
+      "two matching armchairs",
+      "glass-gold table",
+      "two side tables with lamps"
+     ]
+    ],
+    "lighting_configurations": [
+     "crystal chandelier + pair of table lamps + sconces"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#EEE7D9",
+      "accent": "#D4AF37"
+     },
+     {
+      "primary": "#EEE7D9",
+      "accent": "#5D6F8B"
+     }
+    ]
+   },
+   "vs": {
+    "modern_classic": "Neoclassical is fully architectural (pilasters, coffers, crystal, symmetry); Modern Classic keeps only thin moldings with modern furniture."
+   },
+   "prompt": "neoclassical living room, strict symmetry, cream paneled walls with chair rail, pilasters with capitals, coffered ceiling, crystal chandelier, polished marble floor with border, tufted roll-arm ivory sofa with gilded turned legs, pair of blue velvet armchairs, glass and gold coffee table, gilded ornate mirror, velvet drapes, photorealistic",
+   "negative_prompt": "minimal, industrial, concrete, linear LED, asymmetric, boucle, slats"
+  },
+  {
+   "id": "industrial",
+   "name": "Industrial",
+   "name_ar": "إندستريال",
+   "tagline_ar": "طوب ظاهر، حديد أسود، وخامات خام",
+   "summary_ar": "حائط طوب ظاهر، سقف خرسانة ومواسير ظاهرة، شبابيك حديد مقسّمة، جلد كونياك ولمبات إديسون.",
+   "definition": "Loft character inspired by converted factories: exposed brick and concrete, visible services, black steel, reclaimed wood, leather and warm filament lighting in an open layout.",
+   "philosophy": [
+    "Honesty of structure and services",
+    "Raw over refined",
+    "Utility and durability",
+    "Open loft space"
+   ],
+   "architecture": {
+    "lines": "straight, structural",
+    "geometry": "grids (steel windows), cylinders (ducts)",
+    "proportions": "high ceilings, big openings",
+    "symmetry": "casual",
+    "spatial": "open plan, visible structure"
+   },
+   "furniture": {
+    "shapes": "solid, functional, steel frames",
+    "materials": "cognac/brown leather, reclaimed wood, black steel",
+    "colors": "brown, black, grey",
+    "proportions": "robust",
+    "typical_pieces": [
+     "cognac leather sofa",
+     "steel and reclaimed wood coffee table",
+     "Edison cage pendants",
+     "industrial floor lamp"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Brick",
+      "hex": "#7E3A27"
+     },
+     {
+      "name": "Concrete",
+      "hex": "#8F8B85"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Charcoal",
+      "hex": "#2A2A2A"
+     },
+     {
+      "name": "Reclaimed wood",
+      "hex": "#6A4B33"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Cognac",
+      "hex": "#8B4A2B"
+     },
+     {
+      "name": "Amber",
+      "hex": "#FFB766"
+     }
+    ]
+   },
+   "flooring": [
+    "polished or sealed concrete",
+    "dark reclaimed planks"
+   ],
+   "walls": [
+    "exposed clean red/brown brick",
+    "concrete or microcement"
+   ],
+   "ceilings": [
+    "exposed concrete slab",
+    "visible ducts, pipes, conduits"
+   ],
+   "lighting": {
+    "general": "pendant clusters, track lights",
+    "task": "black articulated floor lamp",
+    "accent": "Edison filament bulbs",
+    "fixtures": [
+     "metal cage pendants",
+     "black enamel shades",
+     "exposed bulbs"
+    ]
+   },
+   "materials": {
+    "wood": "reclaimed, dark",
+    "stone": "concrete",
+    "metal": "black steel, galvanised ducts",
+    "glass": "steel-framed grid windows",
+    "fabrics": "leather, canvas, worn wool"
+   },
+   "decor": [
+    "vintage faded rug",
+    "snake plant in concrete pot",
+    "metal objects",
+    "books"
+   ],
+   "arrangement": [
+    "zones defined by rugs in an open loft",
+    "furniture floats in space"
+   ],
+   "signature": [
+    "exposed brick",
+    "exposed ducts",
+    "black grid windows",
+    "cognac leather",
+    "Edison bulbs"
+   ],
+   "avoid": [
+    "gilded ornament",
+    "pastel palettes",
+    "crystal",
+    "boucle",
+    "gypsum cove ceilings"
+   ],
+   "ai": {
+    "mandatory": [
+     "exposed brick or concrete",
+     "black steel elements",
+     "visible ceiling services",
+     "leather and reclaimed wood",
+     "filament lighting"
+    ],
+    "optional": [
+     "grid steel windows",
+     "vintage rug",
+     "metal shelving"
+    ],
+    "prohibited": [
+     "moldings",
+     "crystal chandeliers",
+     "pastel colours",
+     "gypsum false ceilings with coves"
+    ],
+    "material_combinations": [
+     [
+      "brick",
+      "concrete",
+      "black steel",
+      "cognac leather"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "leather sofa",
+      "steel-wood coffee table",
+      "cage pendants",
+      "industrial floor lamp"
+     ]
+    ],
+    "lighting_configurations": [
+     "3 cage pendants + floor lamp + daylight"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#8F8B85",
+      "accent": "#8B4A2B"
+     },
+     {
+      "primary": "#7E3A27",
+      "accent": "#2A2A2A"
+     }
+    ]
+   },
+   "vs": {
+    "rustic": "Industrial is urban (brick, steel, concrete); Rustic is countryside (stone, timber, wool)."
+   },
+   "prompt": "industrial loft living room, exposed red brick wall, exposed concrete ceiling with metal ducts, polished concrete floor, black steel grid window, cognac leather sofa, reclaimed wood and black steel coffee table, Edison bulb cage pendants, vintage rug, photorealistic",
+   "negative_prompt": "moldings, chandelier, pastel, gilded, gypsum ceiling, boucle"
+  },
+  {
+   "id": "scandinavian",
+   "name": "Scandinavian",
+   "name_ar": "إسكندنافي",
+   "tagline_ar": "أبيض، خشب فاتح، وضوء طبيعي",
+   "summary_ar": "حوائط بيضاء وأرضية خشب فاتح، فرش بسيط عملي بأرجل خشب، أقمشة دافية ونباتات — راحة ودفء.",
+   "definition": "Nordic, light-filled and practical: white walls, pale oak, functional furniture with tapered wooden legs, cosy wool and linen textiles and plants. Simple but homely (hygge).",
+   "philosophy": [
+    "Maximise natural light",
+    "Function and comfort for everyday life",
+    "Natural, honest materials",
+    "Cosiness (hygge)"
+   ],
+   "architecture": {
+    "lines": "simple straight lines with soft edges",
+    "geometry": "simple shapes",
+    "proportions": "human-scale, light",
+    "symmetry": "informal",
+    "spatial": "airy, practical"
+   },
+   "furniture": {
+    "shapes": "simple, rounded edges, tapered legs",
+    "materials": "light oak/ash, wool, linen",
+    "colors": "light grey, white, camel, sage",
+    "proportions": "light and leggy",
+    "typical_pieces": [
+     "grey fabric sofa on oak legs",
+     "oak slab coffee table",
+     "white dome pendant",
+     "oak tripod floor lamp"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "White",
+      "hex": "#F4F2EE"
+     },
+     {
+      "name": "Light grey",
+      "hex": "#C8CAC8"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Pale oak",
+      "hex": "#D6BD96"
+     },
+     {
+      "name": "Cream",
+      "hex": "#EDE8DF"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Camel",
+      "hex": "#C49A6C"
+     },
+     {
+      "name": "Sage",
+      "hex": "#8A9A93"
+     },
+     {
+      "name": "Slate",
+      "hex": "#2F3A40"
+     }
+    ]
+   },
+   "flooring": [
+    "light oak planks, matte",
+    "whitewashed boards"
+   ],
+   "walls": [
+    "plain white matte",
+    "simple graphic prints in oak frames"
+   ],
+   "ceilings": [
+    "flat white",
+    "no drop ceilings"
+   ],
+   "lighting": {
+    "general": "daylight + pendant",
+    "task": "tripod floor lamp",
+    "accent": "candles, small table lamps",
+    "fixtures": [
+     "white metal dome pendant",
+     "oak tripod lamp"
+    ]
+   },
+   "materials": {
+    "wood": "light oak, ash, birch",
+    "stone": "rare",
+    "metal": "white/black powder-coat",
+    "glass": "large windows, simple frames",
+    "fabrics": "wool throws, linen, sheepskin"
+   },
+   "decor": [
+    "graphic prints",
+    "plants in simple pots",
+    "wool throw",
+    "ceramic vases"
+   ],
+   "arrangement": [
+    "light, practical grouping around the rug",
+    "free floor space"
+   ],
+   "signature": [
+    "white + pale oak",
+    "tapered wood legs",
+    "dome pendant",
+    "wool throws",
+    "plants"
+   ],
+   "avoid": [
+    "dark heavy woods",
+    "gold and crystal",
+    "gypsum cove ceilings",
+    "heavy drapes",
+    "low Japanese platform furniture"
+   ],
+   "ai": {
+    "mandatory": [
+     "white walls",
+     "light oak floor",
+     "furniture with tapered wooden legs",
+     "cosy textiles",
+     "bright daylight"
+    ],
+    "optional": [
+     "plants",
+     "graphic prints",
+     "tripod lamp",
+     "sheepskin"
+    ],
+    "prohibited": [
+     "gilding",
+     "dark walls",
+     "exposed brick",
+     "low floor-level furniture",
+     "ceiling slats"
+    ],
+    "material_combinations": [
+     [
+      "light oak",
+      "white paint",
+      "wool",
+      "linen"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "grey sofa on oak legs",
+      "oak coffee table",
+      "dome pendant",
+      "tripod lamp"
+     ]
+    ],
+    "lighting_configurations": [
+     "dome pendant + tripod floor lamp + daylight"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#F4F2EE",
+      "accent": "#C49A6C"
+     },
+     {
+      "primary": "#F4F2EE",
+      "accent": "#2F3A40"
+     }
+    ]
+   },
+   "vs": {
+    "japandi": "Scandinavian is brighter, whiter, cooler and leggier; Japandi is lower, warmer, earthier with darker wood contrast and Japanese minimal accents."
+   },
+   "prompt": "scandinavian living room, white walls, light oak plank floor, light grey fabric sofa on tapered oak legs, oak slab coffee table, white dome pendant, oak tripod floor lamp, wool throw, graphic prints in oak frames, plants, bright daylight, cosy hygge, photorealistic",
+   "negative_prompt": "dark walls, gold, crystal, low platform sofa, paper lantern, brick, cove ceiling"
+  },
+  {
+   "id": "japandi",
+   "name": "Japandi",
+   "name_ar": "جاباندي",
+   "tagline_ar": "هدوء ياباني بدفء إسكندنافي",
+   "summary_ar": "فرش واطي بإطارات خشب، حوائط لايم واش ترابية، سقف شرائح خشب، فانوس ورق وزخارف طبيعية قليلة.",
+   "definition": "A hybrid of Japanese minimalism and Scandinavian warmth: low-profile wooden furniture, earthy limewashed walls, natural textures, a few handcrafted objects and serene balance.",
+   "philosophy": [
+    "Wabi-sabi: beauty in imperfection",
+    "Warm minimalism",
+    "Craftsmanship and natural materials",
+    "Balance between light and dark woods"
+   ],
+   "architecture": {
+    "lines": "clean lines, soft organic accents",
+    "geometry": "low horizontals, circles (enso), slats",
+    "proportions": "low to the ground",
+    "symmetry": "balanced asymmetry",
+    "spatial": "calm, uncluttered, grounded"
+   },
+   "furniture": {
+    "shapes": "low, exposed wooden frames, rounded corners",
+    "materials": "oak, ash, dark stained wood, linen, paper",
+    "colors": "oat, clay, olive, charcoal",
+    "proportions": "seat height 34-38 cm",
+    "typical_pieces": [
+     "low wooden-frame sofa",
+     "low round dark wood table",
+     "paper lantern pendant",
+     "low bench/console"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Limewash",
+      "hex": "#E5DDD0"
+     },
+     {
+      "name": "Oat",
+      "hex": "#D9D0C2"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Oak",
+      "hex": "#C9AD88"
+     },
+     {
+      "name": "Dark wood",
+      "hex": "#5E4634"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Olive",
+      "hex": "#9A8B74"
+     },
+     {
+      "name": "Ink",
+      "hex": "#2B2926"
+     }
+    ]
+   },
+   "flooring": [
+    "wide oak planks, matte natural",
+    "tatami-like natural rugs"
+   ],
+   "walls": [
+    "limewash or clay plaster in warm neutrals",
+    "minimal art (enso)"
+   ],
+   "ceilings": [
+    "wood slat ceiling feature",
+    "flat warm white"
+   ],
+   "lighting": {
+    "general": "soft diffused",
+    "task": "paper floor lamp",
+    "accent": "paper lantern pendant",
+    "fixtures": [
+     "rice-paper lantern",
+     "paper column lamp"
+    ]
+   },
+   "materials": {
+    "wood": "light oak + dark stained contrast",
+    "stone": "river stones, ceramic",
+    "metal": "minimal",
+    "glass": "simple wooden frames",
+    "fabrics": "linen, cotton, wool, jute"
+   },
+   "decor": [
+    "ikebana branch in a ceramic vase",
+    "handmade ceramics",
+    "single enso artwork"
+   ],
+   "arrangement": [
+    "low seating around a low table",
+    "lots of negative space",
+    "objects in odd numbers"
+   ],
+   "signature": [
+    "low wood-frame furniture",
+    "limewash walls",
+    "paper lantern",
+    "wood slat ceiling",
+    "light/dark wood contrast"
+   ],
+   "avoid": [
+    "shiny metals and gloss",
+    "bright colours",
+    "clutter",
+    "tall leggy furniture",
+    "ornament"
+   ],
+   "ai": {
+    "mandatory": [
+     "low-profile wooden furniture",
+     "earthy limewash/plaster walls",
+     "natural materials only",
+     "paper lighting",
+     "serene uncluttered composition"
+    ],
+    "optional": [
+     "wood slat ceiling",
+     "ikebana",
+     "enso art",
+     "low bench"
+    ],
+    "prohibited": [
+     "gloss and chrome",
+     "crystal",
+     "bright saturated colours",
+     "tapered tall legs",
+     "busy patterns"
+    ],
+    "material_combinations": [
+     [
+      "oak",
+      "dark stained wood",
+      "linen",
+      "paper",
+      "ceramic"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "low wood-frame sofa",
+      "low round dark table",
+      "low lounge chair",
+      "paper lantern"
+     ]
+    ],
+    "lighting_configurations": [
+     "paper lantern pendant + paper floor lamp + daylight"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#E5DDD0",
+      "accent": "#2B2926"
+     },
+     {
+      "primary": "#D9D0C2",
+      "accent": "#9A8B74"
+     }
+    ]
+   },
+   "vs": {
+    "scandinavian": "Japandi is lower, earthier and more Zen with dark-wood contrast and paper lighting; Scandinavian is whiter and leggier."
+   },
+   "prompt": "japandi living room, warm limewash walls, wide oak plank floor, low sofa with exposed oak frame and oat linen cushions, low round dark wood coffee table, rice paper lantern pendant, wood slat ceiling, ikebana branch in ceramic vase, enso artwork, serene, photorealistic",
+   "negative_prompt": "gloss, chrome, gold, crystal, bright colours, clutter, tall legs, white walls"
+  },
+  {
+   "id": "boho",
+   "name": "Bohemian (Boho)",
+   "name_ar": "بوهو",
+   "tagline_ar": "ألوان دافية، نباتات، وروح حرة",
+   "summary_ar": "طبقات من الأقمشة والسجاد المنقوش، راتان وخشب، نباتات كتير وألوان صدئ وخردلي وزيتي — مساحة مليانة حياة.",
+   "definition": "Free-spirited, collected and layered: warm earthy colours, patterned textiles, rattan and wood, many plants and handmade, travel-found objects arranged eclectically.",
+   "philosophy": [
+    "Self-expression over rules",
+    "Layering textures and patterns",
+    "Nature indoors",
+    "Handmade and collected"
+   ],
+   "architecture": {
+    "lines": "relaxed",
+    "geometry": "mixed",
+    "proportions": "low and lounge-y",
+    "symmetry": "asymmetric",
+    "spatial": "cosy, layered, abundant"
+   },
+   "furniture": {
+    "shapes": "low, relaxed, mixed vintage",
+    "materials": "rattan, cane, wood, velvet, kilim",
+    "colors": "rust, mustard, olive, cream",
+    "proportions": "low lounge seating, poufs",
+    "typical_pieces": [
+     "rust velvet sofa with many cushions",
+     "rattan pendant",
+     "pouf/ottoman",
+     "low wooden table"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Warm sand",
+      "hex": "#E9D8C1"
+     },
+     {
+      "name": "Cream",
+      "hex": "#E7D8C0"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Wood",
+      "hex": "#A97E55"
+     },
+     {
+      "name": "Rattan",
+      "hex": "#C4965E"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Rust",
+      "hex": "#C2703F"
+     },
+     {
+      "name": "Mustard",
+      "hex": "#D9A441"
+     },
+     {
+      "name": "Olive",
+      "hex": "#7A8450"
+     }
+    ]
+   },
+   "flooring": [
+    "warm wood planks",
+    "layered patterned rugs (kilim, Moroccan, jute)"
+   ],
+   "walls": [
+    "warm limewash",
+    "gallery wall of mixed frames",
+    "macrame or textile hangings"
+   ],
+   "ceilings": [
+    "flat, sometimes beams",
+    "hanging planters"
+   ],
+   "lighting": {
+    "general": "warm, low",
+    "task": "table lamps",
+    "accent": "rattan/woven pendants, string lights",
+    "fixtures": [
+     "rattan dome pendant",
+     "woven shades"
+    ]
+   },
+   "materials": {
+    "wood": "medium-warm, carved or simple",
+    "stone": "terracotta",
+    "metal": "brass, hammered copper",
+    "glass": "coloured glass",
+    "fabrics": "velvet, kilim, macrame, cotton prints"
+   },
+   "decor": [
+    "many plants incl. hanging",
+    "patterned cushions",
+    "gallery wall",
+    "baskets",
+    "ceramics"
+   ],
+   "arrangement": [
+    "layered rugs",
+    "floor cushions and poufs",
+    "eclectic mix around a low table"
+   ],
+   "signature": [
+    "patterned layered textiles",
+    "rattan",
+    "abundant plants",
+    "rust/mustard/olive palette",
+    "gallery wall"
+   ],
+   "avoid": [
+    "cold greys",
+    "chrome and glass",
+    "strict symmetry",
+    "bare minimal surfaces",
+    "glossy marble"
+   ],
+   "ai": {
+    "mandatory": [
+     "warm earthy colours",
+     "patterned rugs and cushions",
+     "rattan or woven elements",
+     "many plants",
+     "eclectic layered decor"
+    ],
+    "optional": [
+     "macrame",
+     "gallery wall",
+     "poufs",
+     "hanging plants"
+    ],
+    "prohibited": [
+     "minimal empty surfaces",
+     "chrome",
+     "crystal",
+     "cold grey palette"
+    ],
+    "material_combinations": [
+     [
+      "rattan",
+      "velvet",
+      "wood",
+      "kilim"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "low velvet sofa + cushions",
+      "rattan pendant",
+      "pouf",
+      "low wood table"
+     ]
+    ],
+    "lighting_configurations": [
+     "rattan pendant + warm table lamps"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#E9D8C1",
+      "accent": "#C2703F"
+     },
+     {
+      "primary": "#E7D8C0",
+      "accent": "#7A8450"
+     },
+     {
+      "primary": "#E9D8C1",
+      "accent": "#D9A441"
+     }
+    ]
+   },
+   "vs": {
+    "mediterranean": "Boho is eclectic with patterns and plants everywhere; Mediterranean is architectural (arches, terracotta, beams) with a calm blue-and-white palette."
+   },
+   "prompt": "bohemian living room, warm limewash walls, wood floor, rust velvet sofa with many patterned cushions, layered kilim rugs, rattan pendant, mustard pouf, abundant plants including hanging plants, gallery wall of mixed frames, warm light, photorealistic",
+   "negative_prompt": "minimal, chrome, glass table, crystal, cold grey, symmetric, marble"
+  },
+  {
+   "id": "mediterranean",
+   "name": "Mediterranean",
+   "name_ar": "متوسطي",
+   "tagline_ar": "أقواس، تيراكوتا، وروح البحر",
+   "summary_ar": "حوائط ستوكو بيضاء، أقواس ونيشات، أرضية تيراكوتا، كمرات خشب غامق ولمسات أزرق — صيف دايم.",
+   "definition": "Sun-washed coastal living from Spain, Italy and Greece: textured white stucco, arches and niches, terracotta floors, dark timber beams, wrought iron and blue accents with abundant natural light.",
+   "philosophy": [
+    "Indoor-outdoor living",
+    "Hand-finished, rustic-elegant surfaces",
+    "Sun, sea and earth palette",
+    "Relaxed comfort"
+   ],
+   "architecture": {
+    "lines": "soft, curved",
+    "geometry": "round arches, niches",
+    "proportions": "thick walls, deep reveals",
+    "symmetry": "loose symmetry around arches",
+    "spatial": "airy, bright"
+   },
+   "furniture": {
+    "shapes": "rounded, slip-covered, relaxed",
+    "materials": "linen, dark wood, wrought iron, rattan",
+    "colors": "white, sand, blue, terracotta",
+    "proportions": "deep, comfortable",
+    "typical_pieces": [
+     "white linen slip-covered sofa",
+     "chunky dark wood table",
+     "wrought-iron chandelier"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Stucco white",
+      "hex": "#F3EEE4"
+     },
+     {
+      "name": "Sand",
+      "hex": "#E9E1D3"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Terracotta",
+      "hex": "#B5643E"
+     },
+     {
+      "name": "Dark timber",
+      "hex": "#5E412B"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Aegean blue",
+      "hex": "#2F5D8A"
+     },
+     {
+      "name": "Sky blue",
+      "hex": "#7FA7C9"
+     }
+    ]
+   },
+   "flooring": [
+    "terracotta tiles 30x30",
+    "encaustic patterned tiles"
+   ],
+   "walls": [
+    "textured stucco/lime plaster",
+    "arched niches with shelves",
+    "arched openings"
+   ],
+   "ceilings": [
+    "dark exposed timber beams on white",
+    "flat white"
+   ],
+   "lighting": {
+    "general": "daylight-led",
+    "task": "ceramic table lamps",
+    "accent": "candle-style bulbs",
+    "fixtures": [
+     "wrought-iron ring chandelier",
+     "iron lanterns"
+    ]
+   },
+   "materials": {
+    "wood": "dark stained timber",
+    "stone": "terracotta, limestone",
+    "metal": "wrought iron",
+    "glass": "wood-framed windows",
+    "fabrics": "linen, cotton stripes"
+   },
+   "decor": [
+    "olive tree in terracotta",
+    "blue glazed ceramics in niches",
+    "striped rugs",
+    "seascape art"
+   ],
+   "arrangement": [
+    "sofa between arched niches",
+    "open, airy layout towards windows"
+   ],
+   "signature": [
+    "arches",
+    "terracotta floor",
+    "timber beams",
+    "white stucco",
+    "blue accents"
+   ],
+   "avoid": [
+    "high gloss",
+    "black-and-white minimalism",
+    "chrome",
+    "velvet luxury",
+    "industrial ducts"
+   ],
+   "ai": {
+    "mandatory": [
+     "arched elements",
+     "textured white walls",
+     "terracotta or natural stone floor",
+     "natural wood and iron",
+     "blue or earthy accents"
+    ],
+    "optional": [
+     "timber beams",
+     "niches with ceramics",
+     "olive tree",
+     "striped textiles"
+    ],
+    "prohibited": [
+     "chrome",
+     "glossy lacquer",
+     "crystal",
+     "exposed brick",
+     "neon or bold modern colours"
+    ],
+    "material_combinations": [
+     [
+      "stucco",
+      "terracotta",
+      "dark timber",
+      "wrought iron",
+      "linen"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "slip-covered linen sofa",
+      "chunky wood table",
+      "iron chandelier"
+     ]
+    ],
+    "lighting_configurations": [
+     "wrought-iron chandelier + daylight + ceramic lamps"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#F3EEE4",
+      "accent": "#2F5D8A"
+     },
+     {
+      "primary": "#F3EEE4",
+      "accent": "#B5643E"
+     }
+    ]
+   },
+   "vs": {
+    "rustic": "Mediterranean is white, bright and arched with blue accents; Rustic is darker, woodier with stone walls."
+   },
+   "prompt": "mediterranean living room, white textured stucco walls, arched niches with shelves and blue ceramics, terracotta tile floor, dark wooden ceiling beams, white linen slip-covered sofa with blue cushions, chunky dark wood coffee table, wrought iron chandelier, olive tree in terracotta pot, bright sunlight, photorealistic",
+   "negative_prompt": "chrome, gloss, crystal, black and white, industrial, velvet"
+  },
+  {
+   "id": "art_deco",
+   "name": "Art Deco",
+   "name_ar": "آرت ديكو",
+   "tagline_ar": "هندسة جريئة، نحاس، ومخمل",
+   "summary_ar": "ألوان عميقة (كحلي وزمردي)، تجاليد مضلعة بخطوط نحاس، أرضية رخام شطرنج، مرايا شمس وكنب مخمل منحني — فخامة العشرينات.",
+   "definition": "1920s-30s glamour: bold geometry (fans, sunbursts, chevrons, stepped forms), strong symmetry, rich deep colours, lacquer, velvet, marble and polished brass.",
+   "philosophy": [
+    "Glamour and modernity",
+    "Geometry as ornament",
+    "Luxury materials and high contrast",
+    "Symmetry and stepped forms"
+   ],
+   "architecture": {
+    "lines": "bold geometric",
+    "geometry": "sunbursts, fans, chevrons, stepped ziggurats, circles",
+    "proportions": "vertical emphasis",
+    "symmetry": "strong",
+    "spatial": "theatrical focal wall"
+   },
+   "furniture": {
+    "shapes": "curved, channel-tufted, rounded tub chairs, pedestal tables",
+    "materials": "velvet, lacquer, brass, marble, mirror",
+    "colors": "emerald, navy, blush, black, gold",
+    "proportions": "sculptural, low",
+    "typical_pieces": [
+     "curved channel-tufted velvet sofa",
+     "blush velvet tub chairs",
+     "black lacquer round table with brass",
+     "sunburst mirror",
+     "tiered glass chandelier"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Midnight navy",
+      "hex": "#1E2C38"
+     },
+     {
+      "name": "Ivory",
+      "hex": "#F1EEE8"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Black",
+      "hex": "#121212"
+     },
+     {
+      "name": "Marble white",
+      "hex": "#F1EEE8"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Brass",
+      "hex": "#C9A24D"
+     },
+     {
+      "name": "Emerald",
+      "hex": "#2D6A55"
+     },
+     {
+      "name": "Blush",
+      "hex": "#D49A8E"
+     }
+    ]
+   },
+   "flooring": [
+    "black and white marble checkerboard (diagonal)",
+    "marble with geometric inlays",
+    "herringbone dark wood"
+   ],
+   "walls": [
+    "deep lacquered or matte paint",
+    "fluted panels with brass strips",
+    "geometric brass inlays (fans, arcs)"
+   ],
+   "ceilings": [
+    "stepped tray ceiling with cove",
+    "brass ceiling medallion rings"
+   ],
+   "lighting": {
+    "general": "stepped cove",
+    "task": "lacquer table lamps",
+    "accent": "tiered glass chandelier, sconces",
+    "fixtures": [
+     "tiered frosted glass and brass chandelier",
+     "globe sconces"
+    ]
+   },
+   "materials": {
+    "wood": "dark lacquer, macassar",
+    "stone": "black and white marble",
+    "metal": "polished brass/gold",
+    "glass": "mirror, frosted glass",
+    "fabrics": "velvet, satin"
+   },
+   "decor": [
+    "sunburst mirror",
+    "lacquered urns",
+    "geometric rugs",
+    "fan motifs"
+   ],
+   "arrangement": [
+    "symmetric composition around a statement wall",
+    "pairs of chairs",
+    "round rug centred"
+   ],
+   "signature": [
+    "sunburst/fan motifs",
+    "brass inlays",
+    "checkerboard marble",
+    "curved velvet sofa",
+    "deep jewel colours"
+   ],
+   "avoid": [
+    "rustic textures",
+    "pastel scandi palette",
+    "unfinished materials",
+    "boho clutter"
+   ],
+   "ai": {
+    "mandatory": [
+     "bold geometric motifs",
+     "brass/gold metal",
+     "velvet upholstery",
+     "high-contrast luxurious materials",
+     "symmetry"
+    ],
+    "optional": [
+     "checkerboard floor",
+     "fluted panels",
+     "tiered chandelier",
+     "sunburst mirror"
+    ],
+    "prohibited": [
+     "rustic wood",
+     "raw concrete",
+     "jute and rattan",
+     "plain scandi furniture"
+    ],
+    "material_combinations": [
+     [
+      "velvet",
+      "brass",
+      "black lacquer",
+      "marble"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "curved channel-tufted sofa",
+      "two tub chairs",
+      "lacquer pedestal table",
+      "sunburst mirror"
+     ]
+    ],
+    "lighting_configurations": [
+     "stepped cove + tiered chandelier + lacquer table lamps"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#1E2C38",
+      "accent": "#C9A24D"
+     },
+     {
+      "primary": "#2D6A55",
+      "accent": "#D49A8E"
+     }
+    ]
+   },
+   "vs": {
+    "neoclassical": "Art Deco is geometric, jewel-toned and glossy; Neoclassical is classical columns and cream/gold calm."
+   },
+   "prompt": "art deco living room, midnight navy walls with fluted panels and brass inlays, black and white diagonal checkerboard marble floor, curved emerald velvet channel-tufted sofa, blush velvet tub chairs, black lacquer round coffee table with brass, brass sunburst mirror, tiered frosted glass chandelier, stepped ceiling, glamorous, photorealistic",
+   "negative_prompt": "rustic, raw wood, jute, rattan, pastel, minimal, concrete"
+  },
+  {
+   "id": "rustic",
+   "name": "Rustic",
+   "name_ar": "ريفي",
+   "tagline_ar": "حجر وخشب طبيعي ودفء البيت",
+   "summary_ar": "حائط حجر طبيعي، كمرات خشب ضخمة، أرضية خشب عريض معتّق، جلد وصوف وإضاءة دافية — دفء الريف.",
+   "definition": "Countryside warmth: natural stone, heavy exposed timber, wide distressed floorboards, handcrafted chunky furniture, leather and wool, with warm low lighting.",
+   "philosophy": [
+    "Nature and craft",
+    "Weathered imperfection",
+    "Warmth and comfort",
+    "Heritage materials"
+   ],
+   "architecture": {
+    "lines": "heavy, simple",
+    "geometry": "beams, rough stone shapes",
+    "proportions": "chunky, grounded",
+    "symmetry": "informal",
+    "spatial": "cosy, enclosed"
+   },
+   "furniture": {
+    "shapes": "chunky, rounded, bun feet",
+    "materials": "solid reclaimed wood, leather, wool",
+    "colors": "oatmeal, brown, moss, rust",
+    "proportions": "heavy, deep",
+    "typical_pieces": [
+     "oatmeal wool roll-arm sofa",
+     "leather club chair",
+     "chunky reclaimed wood table",
+     "wood beam chandelier with filament bulbs"
+    ]
+   },
+   "palette": {
+    "primary": [
+     {
+      "name": "Warm plaster",
+      "hex": "#E4D9C7"
+     },
+     {
+      "name": "Stone",
+      "hex": "#A39A8D"
+     }
+    ],
+    "secondary": [
+     {
+      "name": "Aged oak",
+      "hex": "#8B6A4A"
+     },
+     {
+      "name": "Dark timber",
+      "hex": "#5C4330"
+     }
+    ],
+    "accent": [
+     {
+      "name": "Rust",
+      "hex": "#8C3B2A"
+     },
+     {
+      "name": "Moss",
+      "hex": "#5E6B4F"
+     }
+    ]
+   },
+   "flooring": [
+    "wide distressed oak planks",
+    "rough stone flags"
+   ],
+   "walls": [
+    "natural stone feature wall",
+    "warm rough plaster"
+   ],
+   "ceilings": [
+    "heavy dark timber beams",
+    "wood boards"
+   ],
+   "lighting": {
+    "general": "warm 2400-2700K",
+    "task": "ceramic/wood table lamps",
+    "accent": "filament bulbs",
+    "fixtures": [
+     "timber beam chandelier",
+     "iron lanterns"
+    ]
+   },
+   "materials": {
+    "wood": "reclaimed, rough-sawn",
+    "stone": "fieldstone",
+    "metal": "wrought iron",
+    "glass": "small-paned wood windows",
+    "fabrics": "wool, plaid, leather, linen"
+   },
+   "decor": [
+    "plaid throws",
+    "branches in jugs",
+    "books",
+    "wood bowls"
+   ],
+   "arrangement": [
+    "seating gathered around the stone wall",
+    "rug grounding the group"
+   ],
+   "signature": [
+    "stone wall",
+    "exposed beams",
+    "wide distressed floor",
+    "chunky wood table",
+    "plaid and leather"
+   ],
+   "avoid": [
+    "glossy lacquer",
+    "chrome",
+    "high-tech minimalism",
+    "neon colours",
+    "marble"
+   ],
+   "ai": {
+    "mandatory": [
+     "natural stone or rough plaster",
+     "exposed timber",
+     "wood floor",
+     "handcrafted chunky furniture",
+     "warm lighting"
+    ],
+    "optional": [
+     "plaid textiles",
+     "leather chair",
+     "filament chandelier"
+    ],
+    "prohibited": [
+     "gloss",
+     "chrome",
+     "marble",
+     "crystal",
+     "sleek minimal lines"
+    ],
+    "material_combinations": [
+     [
+      "fieldstone",
+      "reclaimed oak",
+      "wool",
+      "leather",
+      "iron"
+     ]
+    ],
+    "furniture_combinations": [
+     [
+      "wool roll-arm sofa",
+      "leather club chair",
+      "chunky wood table",
+      "beam chandelier"
+     ]
+    ],
+    "lighting_configurations": [
+     "beam chandelier + table lamps + daylight"
+    ],
+    "color_combinations": [
+     {
+      "primary": "#E4D9C7",
+      "accent": "#8C3B2A"
+     },
+     {
+      "primary": "#A39A8D",
+      "accent": "#5E6B4F"
+     }
+    ]
+   },
+   "vs": {
+    "industrial": "Rustic uses stone, timber and wool (countryside); Industrial uses brick, steel and concrete (urban loft)."
+   },
+   "prompt": "rustic living room, natural stone feature wall, heavy dark wooden ceiling beams, wide distressed oak floor, oatmeal wool roll-arm sofa with plaid cushions, leather club chair, chunky reclaimed wood coffee table, wood beam chandelier with filament bulbs, warm cosy light, photorealistic",
+   "negative_prompt": "gloss, chrome, marble, crystal, minimal, neon, concrete"
+  }
+ ]
+}
