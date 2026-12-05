@@ -1,260 +1,314 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>BEZALEL STUDIO | Architecture · Interior Design · Fine Finishes</title>
-<meta name="description" content="بزاليل ستوديو — تصميم داخلي، عمارة وتشطيب كامل في القاهرة الكبرى. من أول فكرة لحد التسليم، بإشراف هندسي مباشر.">
-<meta name="theme-color" content="#080808">
+<title>BEZALEL STUDIO | من الطوب الأحمر لحد المفتاح</title>
+<meta name="description" content="بزاليل ستوديو — تصميم داخلي، عمارة وتشطيب كامل في القاهرة الكبرى. شوف شقتك بتتحول من الطوب الأحمر للتشطيب النهائي، واختار من 12 ستايل.">
+<meta name="theme-color" content="#070707">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BEZALEL STUDIO">
-<meta property="og:title" content="BEZALEL STUDIO — مساحتك، بتفاصيل تليق بيك">
+<meta property="og:title" content="BEZALEL STUDIO — من الطوب الأحمر لحد المفتاح">
 <meta property="og:description" content="تصميم داخلي · عمارة · تشطيب كامل في القاهرة الكبرى. احجز استشارة مجانية.">
 <meta property="og:url" content="https://bezalelstudio06-creator.github.io/">
 <meta property="og:image" content="https://bezalelstudio06-creator.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23080808'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='40' fill='%23C9A24B'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="frames/land/f000.webp" media="(min-aspect-ratio: 1/1)">
+<link rel="preload" as="image" href="frames/port/f000.webp" media="(max-aspect-ratio: 1/1)">
 <style>
-  :root { --ink:#080808; --char:#121110; --gold:#C9A24B; --gold-soft:#E7CF95; --paper:#F5F1E8; --line:rgba(201,162,75,.26); --mute:#9a9388; --ease:cubic-bezier(.2,.7,.1,1); }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:var(--ink); color:#ECE6D9; font-family:'Tajawal',system-ui,sans-serif; font-weight:300; line-height:1.7; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
-  .serif { font-family:'Cormorant Garamond','Tajawal',serif; }
-  .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
-  a { color:inherit; text-decoration:none; }
-  ::selection { background:var(--gold); color:#000; }
-  :focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+:root{
+  --ink:#070707; --ink2:#0E0E0E; --line:rgba(255,255,255,.12); --txt:#F2EEE6; --mute:rgba(242,238,230,.62);
+  --gold:#C9A24B; --gold2:#E2C57A; --ivory:#F4EFE6; --r:18px;
+  --f-ar:'Tajawal',system-ui,sans-serif; --f-serif:'Cormorant Garamond',Georgia,serif;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto;overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+body{background:var(--ink);color:var(--txt);font-family:var(--f-ar);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--gold);color:#000}
+.serif{font-family:var(--f-serif)}
+.wrap{width:min(1240px,100% - var(--pad)*2);margin-inline:auto}
 
-  /* intro curtain */
-  #intro { position:fixed; inset:0; z-index:100; background:#050505; display:flex; align-items:center; justify-content:center; transition:opacity .8s var(--ease), visibility .8s; }
-  #intro.gone { opacity:0; visibility:hidden; }
-  #intro .im { text-align:center; direction:ltr; }
-  #intro b { display:block; color:#fff; font-weight:700; letter-spacing:.55em; font-size:22px; padding-left:.55em; animation:rise 1s var(--ease) both; }
-  #intro i { display:block; font-style:normal; color:var(--gold); letter-spacing:.9em; font-size:11px; margin-top:12px; padding-left:.9em; animation:rise 1s .15s var(--ease) both; }
-  #intro s { display:block; height:1px; width:0; background:var(--gold); margin:22px auto 0; animation:draw 1.2s .3s var(--ease) forwards; }
-  @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
-  @keyframes draw { to { width:160px; } }
+/* ---------------- loader */
+#loader{position:fixed;inset:0;z-index:100;background:var(--ink);display:grid;place-items:center;transition:opacity .8s ease,visibility .8s}
+#loader.out{opacity:0;visibility:hidden}
+.ld{display:grid;justify-items:center;gap:14px}
+.ld b{font-family:var(--f-serif);font-weight:500;font-size:clamp(30px,6vw,54px);letter-spacing:.42em;text-indent:.42em;color:var(--txt)}
+.ld i{font-style:normal;font-size:11px;letter-spacing:.7em;text-indent:.7em;color:var(--gold)}
+.ld .bar{width:180px;height:1px;background:var(--line);overflow:hidden;margin-top:18px}
+.ld .bar s{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.ld em{font-style:normal;font-size:11px;color:var(--mute);letter-spacing:.2em;font-variant-numeric:tabular-nums}
 
-  #bar { position:fixed; top:0; left:0; height:2px; width:0; background:linear-gradient(90deg,var(--gold),var(--gold-soft)); z-index:60; }
-  #glow { position:fixed; width:420px; height:420px; border-radius:50%; pointer-events:none; z-index:1; left:0; top:0; opacity:0;
-          background:radial-gradient(circle, rgba(201,162,75,.13), transparent 62%); transform:translate(-50%,-50%); transition:opacity .4s; }
+/* ---------------- header */
+.top{position:fixed;inset-inline:0;top:0;z-index:50;padding:18px 0;transition:background .4s,padding .4s,border-color .4s;border-bottom:1px solid transparent}
+.top.solid{background:rgba(7,7,7,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 0;border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mark{display:grid;line-height:1;direction:ltr}
+.mark b{font-family:var(--f-serif);font-weight:600;font-size:22px;letter-spacing:.34em}
+.mark i{font-style:normal;font-size:8.5px;letter-spacing:.78em;color:var(--gold);margin-top:5px}
+.top nav{display:flex;align-items:center;gap:10px}
+.lang{font-size:13px;padding:8px 12px;border:1px solid var(--line);border-radius:99px;color:var(--mute)}
+.lang:hover{color:var(--txt);border-color:rgba(255,255,255,.3)}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#0b0b0b;font-weight:700;font-size:15px;padding:14px 24px;border-radius:99px;transition:transform .25s,background .25s,box-shadow .25s;box-shadow:0 10px 30px -12px rgba(201,162,75,.7)}
+.cta:hover{background:var(--gold2);transform:translateY(-2px)}
+.cta.sm{padding:9px 16px;font-size:13px}
+.cta svg{width:16px;height:16px}
+.ghost{display:inline-flex;align-items:center;gap:10px;font-weight:500;padding:13px 22px;border-radius:99px;border:1px solid rgba(255,255,255,.28);transition:border-color .25s,background .25s}
+.ghost:hover{border-color:var(--gold);background:rgba(201,162,75,.08)}
 
-  header.top { position:fixed; inset:0 0 auto 0; z-index:50; transition:background .4s, border-color .4s; border-bottom:1px solid transparent; }
-  header.top.solid { background:rgba(8,8,8,.84); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-color:var(--line); }
-  .top .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; }
-  .mark { display:flex; flex-direction:column; line-height:1; direction:ltr; }
-  .mark b { font-weight:700; letter-spacing:.42em; font-size:15px; color:#fff; }
-  .mark i { font-style:normal; letter-spacing:.62em; font-size:9px; color:var(--gold); margin-top:6px; }
-  .top nav { display:flex; align-items:center; gap:14px; }
-  .lang { background:none; border:1px solid var(--line); color:var(--gold-soft); height:36px; padding:0 14px; font:inherit; font-size:13px; cursor:pointer; transition:border-color .3s, color .3s; }
-  .lang:hover { border-color:var(--gold); color:#fff; }
-  .cta { position:relative; overflow:hidden; display:inline-flex; align-items:center; justify-content:center; gap:10px; height:52px; padding:0 30px; background:var(--gold); color:#0a0a0a; font-weight:500; font-size:15px; border:0; cursor:pointer; font-family:inherit; transition:transform .35s var(--ease), box-shadow .35s; }
-  .cta::after { content:""; position:absolute; inset:0; background:linear-gradient(110deg, transparent 30%, rgba(255,255,255,.55) 50%, transparent 70%); transform:translateX(-120%); transition:transform .8s var(--ease); }
-  .cta:hover { transform:translateY(-2px); box-shadow:0 18px 40px -18px rgba(201,162,75,.8); }
-  .cta:hover::after { transform:translateX(120%); }
-  .cta.sm { height:36px; padding:0 18px; font-size:13px; }
-  .ghost { display:inline-flex; align-items:center; height:52px; padding:0 24px; border:1px solid var(--line); color:#ECE6D9; font-size:15px; transition:border-color .3s, background .3s; }
-  .ghost:hover { border-color:var(--gold); background:rgba(201,162,75,.08); }
+/* ---------------- story (scroll-scrubbed sequence) */
+#story{position:relative;height:820vh}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#seq{position:absolute;inset:0;width:100%;height:100%;display:block}
+.shade{position:absolute;inset:0;pointer-events:none;
+  background:
+   linear-gradient(to top,rgba(5,5,5,.88) 0%,rgba(5,5,5,.35) 32%,rgba(5,5,5,0) 55%),
+   linear-gradient(to bottom,rgba(5,5,5,.55) 0%,rgba(5,5,5,0) 18%),
+   radial-gradient(120% 90% at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+.grain{position:absolute;inset:-50%;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.chap{position:absolute;inset-inline:var(--pad);bottom:clamp(96px,14vh,150px);max-width:900px;opacity:0;will-change:opacity,transform;pointer-events:none;text-shadow:0 2px 28px rgba(0,0,0,.5)}
+.chap .eb{text-shadow:0 1px 10px rgba(0,0,0,.8)}
+.chap.on{pointer-events:auto}
+.chap .eb{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.18em;color:var(--gold);margin-bottom:18px;font-weight:500}
+.chap .eb:before{content:"";width:34px;height:1px;background:var(--gold)}
+.chap h2{font-weight:900;font-size:clamp(44px,8.2vw,124px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+html[lang=en] .chap h2{font-weight:800;letter-spacing:-.025em;text-transform:uppercase;font-size:clamp(40px,7.4vw,112px)}
+.chap h2 b{color:var(--gold);font-weight:inherit;display:inline-block}
+.chap h2 .w{display:inline-block;will-change:transform,opacity}
+.chap p{margin-top:18px;font-size:clamp(16px,1.6vw,20px);color:var(--mute);max-width:560px;font-weight:400}
+.chap .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hud{position:absolute;inset-inline-end:var(--pad);top:50%;transform:translateY(-50%);display:grid;gap:14px;font-size:12px;color:rgba(242,238,230,.78);z-index:2;padding:18px 18px;border-radius:14px;background:rgba(7,7,7,.38);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08)}
+.hud li{list-style:none;display:flex;align-items:center;gap:10px;transition:color .3s}
+.hud li i{width:7px;height:7px;border-radius:50%;border:1px solid rgba(255,255,255,.45);transition:all .3s;flex:none}
+.hud li.on{color:var(--txt)}
+.hud li.on i{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,162,75,.18)}
+.hud li.past i{background:rgba(255,255,255,.55);border-color:transparent}
+.meter{position:absolute;inset-inline:var(--pad);bottom:34px;display:flex;align-items:center;gap:16px;font-size:12px;color:var(--mute);letter-spacing:.12em}
+.meter .tr{flex:1;height:2px;background:rgba(255,255,255,.14);border-radius:2px;overflow:hidden}
+.meter .tr s{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+html[dir=rtl] .meter .tr s{margin-inline-start:auto;background:linear-gradient(270deg,var(--gold),var(--gold2))}
+.meter b{font-size:30px;font-weight:800;color:var(--txt);font-variant-numeric:tabular-nums;letter-spacing:0;min-width:3.2ch;text-align:center}
+.meter .stg{color:var(--txt);min-width:110px}
+.cue{position:absolute;left:50%;bottom:86px;transform:translateX(-50%);display:grid;justify-items:center;gap:8px;font-size:12px;letter-spacing:.2em;color:var(--mute);transition:opacity .4s}
+.cue s{width:1px;height:44px;background:linear-gradient(var(--gold),transparent);animation:cue 1.8s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 
-  /* hero */
-  .hero { position:relative; min-height:100vh; display:flex; align-items:center; padding:110px 0 70px; overflow:hidden;
-          background:radial-gradient(1100px 620px at 78% 30%, rgba(201,162,75,.13), transparent 62%), linear-gradient(180deg,#080808,#0f0e0d); }
-  [dir="rtl"] .hero { background:radial-gradient(1100px 620px at 22% 30%, rgba(201,162,75,.13), transparent 62%), linear-gradient(180deg,#080808,#0f0e0d); }
-  .hero .wrap { width:100%; display:grid; grid-template-columns:1fr 1.05fr; gap:28px; align-items:center; position:relative; z-index:2; }
-  .eyebrow { color:var(--gold); letter-spacing:.32em; font-size:12px; text-transform:uppercase; margin-bottom:22px; display:flex; align-items:center; gap:14px; }
-  .eyebrow::before { content:""; width:36px; height:1px; background:var(--gold); }
-  [dir="rtl"] .eyebrow { letter-spacing:.06em; font-size:14px; }
-  .hero h1 { font-size:clamp(42px,6.2vw,88px); line-height:1.04; font-weight:500; color:#fff; }
-  [dir="rtl"] .hero h1 { font-family:'Tajawal',sans-serif; font-weight:800; line-height:1.22; font-size:clamp(36px,5.2vw,70px); }
-  .hero h1 em { font-style:italic; background:linear-gradient(100deg,var(--gold),var(--gold-soft) 55%,var(--gold)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  [dir="rtl"] .hero h1 em { font-style:normal; }
-  .hero h1 .ln { display:block; overflow:hidden; }
-  .hero h1 .ln > span { display:block; transform:translateY(105%); transition:transform 1.1s var(--ease); }
-  .ready .hero h1 .ln > span { transform:none; }
-  .hero h1 .ln:nth-child(2) > span { transition-delay:.12s; }
-  .hero p.lead { max-width:50ch; margin:26px 0 34px; font-size:18px; color:#cbc4b6; opacity:0; transform:translateY(14px); transition:all 1s .35s var(--ease); }
-  .hero .row { display:flex; gap:12px; flex-wrap:wrap; opacity:0; transform:translateY(14px); transition:all 1s .5s var(--ease); }
-  .ready .hero p.lead, .ready .hero .row { opacity:1; transform:none; }
+/* ---------------- marquee */
+.marq{border-block:1px solid var(--line);overflow:hidden;contain:paint;direction:ltr;padding:22px 0;background:#090909}
+.marq div{display:flex;gap:48px;width:max-content;animation:marq 38s linear infinite;font-family:var(--f-serif);font-size:clamp(22px,3vw,36px);color:rgba(242,238,230,.5);white-space:nowrap;direction:ltr}
+.marq span:nth-child(odd){color:var(--txt);font-style:italic}
+.marq em{font-style:normal;color:var(--gold)}
+@keyframes marq{to{transform:translateX(-50%)}}
 
-  .stage { position:relative; height:min(74vh,640px); min-height:420px; opacity:0; transition:opacity 1.4s .3s; }
-  .ready .stage { opacity:1; }
-  .stage canvas { width:100%; height:calc(100% - 92px); display:block; cursor:grab; touch-action:pan-y; }
-  .stage canvas:active { cursor:grabbing; }
-  .stage .hint { position:absolute; top:14px; inset-inline-end:10px; font-size:12px; color:var(--mute); letter-spacing:.08em; display:flex; align-items:center; gap:8px; pointer-events:none; }
-  .stage .hint::before { content:""; width:22px; height:22px; border:1px solid var(--line); border-radius:50%; background:radial-gradient(circle,var(--gold) 0 3px,transparent 4px); animation:pulse 2.2s infinite; }
-  @keyframes pulse { 50% { transform:scale(1.25); opacity:.5; } }
-  .styles { position:absolute; bottom:6px; left:0; right:0; display:flex; justify-content:center; gap:8px; flex-wrap:wrap; }
-  .styles .lbl { width:100%; text-align:center; font-size:12px; letter-spacing:.14em; color:var(--mute); margin-bottom:6px; }
-  .chip { display:inline-flex; align-items:center; gap:9px; height:40px; padding:0 16px; border:1px solid var(--line); background:rgba(8,8,8,.55); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); color:#d9d2c4; font:inherit; font-size:13.5px; cursor:pointer; transition:all .35s var(--ease); }
-  .chip i { width:14px; height:14px; border-radius:50%; border:1px solid rgba(255,255,255,.25); }
-  .chip:hover { border-color:var(--gold); }
-  .chip.on { background:var(--gold); color:#0a0a0a; border-color:var(--gold); font-weight:500; }
-  .scrolldown { position:absolute; bottom:22px; left:50%; width:1px; height:54px; background:linear-gradient(var(--gold),transparent); overflow:hidden; z-index:3; }
-  .scrolldown::after { content:""; position:absolute; top:-50%; left:0; width:1px; height:50%; background:#fff; animation:drop 2s infinite var(--ease); }
-  @keyframes drop { to { top:110%; } }
+/* ---------------- sections */
+section.blk{padding:clamp(80px,12vw,150px) 0}
+.kick{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.2em;color:var(--gold);margin-bottom:16px}
+.kick:before{content:"";width:28px;height:1px;background:var(--gold)}
+.h2{font-weight:800;font-size:clamp(34px,5.4vw,72px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+.h2 b{color:var(--gold);font-weight:inherit}
+.sub{color:var(--mute);font-size:clamp(16px,1.5vw,19px);max-width:640px;margin-top:16px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
 
-  /* marquee */
-  .marq { border-block:1px solid var(--line); overflow:hidden; padding:18px 0; background:#0b0a09; direction:ltr; }
-  .marq div { display:flex; gap:56px; width:max-content; animation:slide 38s linear infinite; }
-  .marq span { font-family:'Cormorant Garamond',serif; font-size:26px; font-style:italic; color:transparent; -webkit-text-stroke:1px rgba(201,162,75,.6); white-space:nowrap; }
-  .marq span:nth-child(even) { color:var(--gold); -webkit-text-stroke:0; font-size:14px; align-self:center; }
-  @keyframes slide { to { transform:translateX(-50%); } }
+/* ---------------- styles gallery */
+#styles{background:radial-gradient(80% 60% at 50% 0%,rgba(201,162,75,.08),transparent 70%),var(--ink)}
+.sg{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);margin-top:44px;align-items:start}
+.sg>*{min-width:0}
+.viewer{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#111;box-shadow:0 40px 80px -40px rgba(0,0,0,.9);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.viewer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s ease}
+.viewer .after img.fade{opacity:0}
+.viewer .before{position:absolute;inset:0;clip-path:inset(0 0 0 var(--cut,50%));z-index:2}
+html[dir=rtl] .viewer .before{clip-path:inset(0 var(--cut,50%) 0 0)}
+.viewer .hdl{position:absolute;top:0;bottom:0;inset-inline-start:var(--pos,50%);width:2px;margin-inline-start:-1px;background:var(--gold);z-index:3;cursor:ew-resize}
+.viewer .hdl:after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(10,10,10,.72);border:1px solid var(--gold);backdrop-filter:blur(6px);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C9A24B' stroke-width='1.6'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E");background-size:24px;background-position:center;background-repeat:no-repeat}
+.viewer .tag{position:absolute;top:14px;z-index:4;font-size:12px;letter-spacing:.14em;padding:6px 12px;border-radius:99px;background:rgba(7,7,7,.6);backdrop-filter:blur(8px)}
+.viewer .tag.b{inset-inline-end:14px}
+.viewer .tag.a{inset-inline-start:14px;color:var(--gold)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-top:18px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:10px 16px;border-radius:99px;border:1px solid var(--line);font-size:14px;color:var(--mute);transition:all .25s;white-space:nowrap}
+.chip small{display:block;font-size:10px;letter-spacing:.12em;opacity:.7;font-family:var(--f-serif);direction:ltr}
+.chip:hover{color:var(--txt);border-color:rgba(255,255,255,.3)}
+.chip.on{background:var(--txt);color:#0b0b0b;border-color:var(--txt)}
+.info{position:sticky;top:96px}
+.info .num{font-family:var(--f-serif);color:var(--gold);font-size:15px;letter-spacing:.2em;direction:ltr;display:inline-block}
+.info h3{font-size:clamp(34px,4vw,56px);font-weight:800;line-height:1.05;margin-top:6px}
+.info .en{font-family:var(--f-serif);font-style:italic;font-size:22px;color:var(--mute);direction:ltr;display:inline-block}
+.info .tg{font-size:19px;margin-top:18px;color:var(--txt);font-weight:500}
+.info p{color:var(--mute);margin-top:10px}
+.pal{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.pal span{display:grid;justify-items:center;gap:6px;font-size:10px;color:var(--mute);direction:ltr;letter-spacing:.06em}
+.pal i{width:38px;height:38px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.sig{margin-top:22px;display:grid;gap:9px}
+.sig li{list-style:none;display:flex;gap:10px;align-items:baseline;font-size:15px}
+.sig li:before{content:"";width:6px;height:6px;flex:none;transform:rotate(45deg) translateY(-2px);background:var(--gold)}
+.info .cta{margin-top:28px}
+.swap{animation:swap .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes swap{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
-  section { padding:112px 0; position:relative; }
-  section.light { background:var(--paper); color:#1a1917; }
-  .kicker { color:var(--gold); letter-spacing:.3em; font-size:12px; text-transform:uppercase; margin-bottom:16px; }
-  [dir="rtl"] .kicker { letter-spacing:.06em; font-size:14px; }
-  .light .kicker { color:#9a7a2c; }
-  h2 { font-size:clamp(32px,4.6vw,56px); font-weight:500; line-height:1.12; margin-bottom:16px; }
-  [dir="rtl"] h2 { font-family:'Tajawal',sans-serif; font-weight:700; line-height:1.35; font-size:clamp(28px,4vw,46px); }
-  .sub { max-width:58ch; color:var(--mute); font-size:17px; margin-bottom:56px; }
-  .light .sub { color:#6a6459; }
+/* ---------------- services & process */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.card{position:relative;padding:34px 30px;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(160deg,#121212,#0a0a0a);overflow:hidden;transition:border-color .4s,transform .4s}
+.card:hover{border-color:rgba(201,162,75,.5);transform:translateY(-4px)}
+.card .n{font-family:var(--f-serif);font-size:56px;line-height:1;color:rgba(201,162,75,.35);direction:ltr}
+.card h3{font-size:24px;font-weight:700;margin-top:18px}
+.card p{color:var(--mute);margin-top:8px}
+.card ul{margin-top:18px;display:grid;gap:8px}
+.card li{list-style:none;font-size:14px;color:var(--txt);display:flex;gap:10px}
+.card li:before{content:"—";color:var(--gold)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;border-top:1px solid var(--line)}
+.flow div{padding:28px 22px 0 0;position:relative}
+html[dir=rtl] .flow div{padding:28px 0 0 22px}
+.flow div:before{content:"";position:absolute;top:-5px;inset-inline-start:0;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.flow b{font-family:var(--f-serif);font-size:15px;color:var(--gold);letter-spacing:.2em;direction:ltr;display:inline-block}
+.flow h4{font-size:20px;font-weight:700;margin-top:10px}
+.flow p{color:var(--mute);font-size:15px;margin-top:6px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.areas span{padding:9px 16px;border:1px solid var(--line);border-radius:99px;font-size:14px;color:var(--mute)}
+.quote{padding:clamp(70px,10vw,120px) 0;text-align:center;border-top:1px solid var(--line)}
+.quote p{font-size:clamp(26px,3.6vw,48px);font-weight:300;max-width:900px;margin:auto;line-height:1.35}
+.quote b{color:var(--gold);font-weight:700}
 
-  /* service cards with 3D tilt */
-  .svc { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; perspective:1400px; }
-  .card { position:relative; background:#fff; padding:40px 32px 36px; border:1px solid rgba(26,25,23,.1); transform-style:preserve-3d; transition:transform .5s var(--ease), box-shadow .5s; will-change:transform; overflow:hidden; }
-  .card::before { content:""; position:absolute; inset:0; background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%), rgba(201,162,75,.2), transparent 55%); opacity:0; transition:opacity .4s; }
-  .card::after { content:""; position:absolute; inset-inline-start:0; top:0; height:2px; width:0; background:var(--gold); transition:width .6s var(--ease); }
-  .card:hover { box-shadow:0 40px 70px -40px rgba(0,0,0,.45); }
-  .card:hover::before { opacity:1; } .card:hover::after { width:100%; }
-  .card > * { position:relative; transform:translateZ(28px); }
-  .card .no { font-family:'Cormorant Garamond',serif; font-size:64px; line-height:1; color:transparent; -webkit-text-stroke:1px var(--gold); margin-bottom:22px; direction:ltr; }
-  .card svg { width:44px; height:44px; stroke:#1a1917; fill:none; stroke-width:1.1; margin-bottom:18px; }
-  .card h3 { font-size:23px; font-weight:500; margin-bottom:10px; }
-  .card p { color:#5b564d; font-size:15.5px; }
-  .card ul { list-style:none; margin-top:18px; font-size:14.5px; color:#38352f; }
-  .card li { padding:9px 0; border-top:1px solid rgba(26,25,23,.1); display:flex; gap:10px; align-items:baseline; }
-  .card li::before { content:""; width:5px; height:5px; background:var(--gold); transform:rotate(45deg); flex:none; }
+/* ---------------- contact */
+#contact{background:var(--ivory);color:#141414}
+#contact .kick{color:#9A7A32}
+#contact .kick:before{background:#9A7A32}
+#contact .h2 b{color:#9A7A32}
+#contact .sub{color:#555}
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:start}
+.pitch ul{margin-top:28px;display:grid;gap:12px}
+.pitch li{list-style:none;display:flex;gap:12px;align-items:center;font-weight:500}
+.pitch li:before{content:"✓";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#141414;color:var(--gold);font-size:12px;flex:none}
+.picked{display:none;margin-top:26px;padding:14px 18px;border-radius:12px;background:#141414;color:#eee;font-size:14px}
+.picked b{color:var(--gold)}
+form{position:relative;background:#fff;border-radius:22px;padding:clamp(22px,3vw,38px);box-shadow:0 30px 60px -30px rgba(0,0,0,.25)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px;color:#333}
+form input,form select,form textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid #ddd5c8;border-radius:12px;background:#FBF9F5;color:#141414;transition:border-color .2s,box-shadow .2s}
+form input:focus,form select:focus,form textarea:focus{outline:0;border-color:#B28E3F;box-shadow:0 0 0 4px rgba(201,162,75,.18)}
+form textarea{min-height:96px;resize:vertical}
+form .cta{width:100%;justify-content:center;margin-top:22px;font-size:16px;padding:16px}
+.hp{position:absolute;top:0;inset-inline-start:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);opacity:0;pointer-events:none}
+.fmsg{margin-top:12px;color:#B3261E;font-size:14px;min-height:20px}
+.sent{text-align:center;padding:40px 10px}
+.sent .tick{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;background:#141414;color:var(--gold);display:grid;place-items:center;font-size:28px}
+.sent h3{font-size:26px}
+.sent p{color:#555;margin-top:6px}
+.note{margin-top:14px;font-size:13px;color:#7a6a45;background:#F6EEDC;border-radius:10px;padding:10px 12px;display:none}
+footer{padding:36px 0 110px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.dock{position:fixed;inset-inline:16px;bottom:max(14px,env(safe-area-inset-bottom));z-index:40;display:none;transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.dock.on{transform:none}
+.dock .cta{width:100%;justify-content:center;padding:16px}
 
-  /* process timeline */
-  .flow { position:relative; display:grid; grid-template-columns:repeat(4,1fr); gap:30px; padding-top:40px; }
-  .flow .rail { position:absolute; top:11px; left:0; right:0; height:1px; background:var(--line); }
-  .flow .rail i { display:block; height:100%; width:0; background:var(--gold); transition:width 1.6s var(--ease); margin-inline-start:0; }
-  .flow.in .rail i { width:100%; }
-  .flow .st { position:relative; }
-  .flow .st::before { content:""; position:absolute; top:-35px; inset-inline-start:0; width:13px; height:13px; border:1px solid var(--gold); background:var(--ink); transform:rotate(45deg); transition:background .5s; }
-  .flow.in .st::before { background:var(--gold); }
-  .flow .n { font-family:'Cormorant Garamond',serif; color:var(--gold); font-size:30px; direction:ltr; display:block; margin-bottom:8px; }
-  .flow h3 { font-size:19px; font-weight:500; color:#fff; margin-bottom:6px; }
-  .flow p { color:var(--mute); font-size:15px; }
-  .areas { display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; }
-  .areas span { border:1px solid var(--line); padding:9px 18px; font-size:14.5px; color:#d6cfc1; transition:all .3s; }
-  .areas span:hover { background:var(--gold); color:#0a0a0a; border-color:var(--gold); }
-
-  /* statement */
-  .state { text-align:center; padding:120px 0; background:linear-gradient(180deg,#0f0e0d,#080808); border-block:1px solid var(--line); }
-  .state p { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:clamp(28px,4.4vw,56px); line-height:1.25; max-width:22ch; margin:0 auto; color:#fff; }
-  [dir="rtl"] .state p { font-family:'Tajawal',sans-serif; font-style:normal; font-weight:500; line-height:1.6; font-size:clamp(24px,3.4vw,42px); }
-  .state p b { font-weight:inherit; color:var(--gold-soft); }
-
-  /* contact */
-  .contact { display:grid; grid-template-columns:1fr 1.1fr; gap:64px; align-items:start; }
-  .pitch p { color:#6a6459; font-size:17px; margin-bottom:22px; }
-  .pitch li { list-style:none; padding:14px 0; border-top:1px solid rgba(26,25,23,.12); font-size:15.5px; display:flex; gap:12px; align-items:baseline; }
-  .pitch li::before { content:""; width:6px; height:6px; background:var(--gold); transform:rotate(45deg); flex:none; }
-  .picked { margin-top:26px; padding:16px 18px; border:1px solid rgba(154,122,44,.4); background:rgba(201,162,75,.1); font-size:14.5px; display:none; }
-  .picked b { font-weight:500; }
-  form { background:#0d0c0b; color:#ECE6D9; padding:38px; border:1px solid var(--line); position:relative; box-shadow:0 50px 90px -50px rgba(0,0,0,.7); }
-  form::before { content:""; position:absolute; top:-1px; inset-inline-start:-1px; width:64px; height:64px; border-top:2px solid var(--gold); border-inline-start:2px solid var(--gold); pointer-events:none; }
-  form::after { content:""; position:absolute; bottom:-1px; inset-inline-end:-1px; width:64px; height:64px; border-bottom:2px solid var(--gold); border-inline-end:2px solid var(--gold); pointer-events:none; }
-  .f2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-  label { display:block; font-size:12.5px; color:#a89f90; margin:16px 0 6px; letter-spacing:.04em; }
-  input, select, textarea { width:100%; height:48px; padding:0 2px; border:0; border-bottom:1px solid rgba(236,230,217,.25); background:transparent; font:inherit; font-size:16px; color:#fff; border-radius:0; transition:border-color .3s; }
-  select option { color:#111; }
-  textarea { height:84px; padding:10px 2px; resize:vertical; }
-  input:focus, select:focus, textarea:focus { outline:none; border-color:var(--gold); }
-  input::placeholder { color:#6d665b; }
-  .hp { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); opacity:0; pointer-events:none; }
-  form .cta { width:100%; margin-top:28px; height:54px; }
-  form .cta:disabled { opacity:.55; cursor:default; transform:none; box-shadow:none; }
-  .fmsg { min-height:22px; margin-top:12px; font-size:14.5px; color:#ff8f85; }
-  .done { text-align:center; padding:34px 0; }
-  .done .tick { width:64px; height:64px; border:1px solid var(--gold); border-radius:50%; display:inline-flex; align-items:center; justify-content:center; color:var(--gold); font-size:28px; margin-bottom:18px; animation:pop .6s var(--ease); }
-  @keyframes pop { from { transform:scale(.4); opacity:0; } }
-  .done h3 { font-size:24px; font-weight:500; margin-bottom:8px; color:#fff; }
-  .done p { color:#a89f90; }
-
-  footer { border-top:1px solid var(--line); padding:40px 0; color:var(--mute); font-size:13.5px; }
-  footer .wrap { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
-  .dock { display:none; }
-
-  .rv { opacity:0; transform:translateY(26px); transition:opacity .9s var(--ease), transform .9s var(--ease); transition-delay:var(--d,0s); }
-  .rv.in { opacity:1; transform:none; }
-  @media (prefers-reduced-motion:reduce) { .rv, .hero h1 .ln > span, .hero p.lead, .hero .row, .stage { opacity:1 !important; transform:none !important; transition:none !important; } .marq div { animation:none; } #intro { display:none; } }
-  @media (max-width:900px) {
-    section { padding:76px 0; }
-    .hero { padding:96px 0 40px; min-height:auto; }
-    .hero .wrap { grid-template-columns:1fr; gap:6px; }
-    .stage { height:400px; min-height:0; order:2; margin-top:8px; }
-    .svc, .contact { grid-template-columns:1fr; } .contact { gap:34px; }
-    .flow { grid-template-columns:1fr; gap:26px; padding-top:0; padding-inline-start:30px; }
-    .flow .rail { top:0; bottom:0; left:auto; right:auto; inset-inline-start:6px; width:1px; height:auto; }
-    .flow .rail i { width:100% !important; height:0; transition:height 1.6s var(--ease); } .flow.in .rail i { height:100%; }
-    .flow .st::before { top:8px; inset-inline-start:-30px; }
-    form { padding:26px 22px; } .f2 { grid-template-columns:1fr; gap:0; } .top .cta { display:none; } .scrolldown, #glow { display:none; }
-    .state { padding:84px 0; }
-    .dock { display:flex; position:fixed; bottom:0; left:0; right:0; z-index:40; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(8,8,8,.9); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-top:1px solid var(--line); transform:translateY(110%); transition:transform .5s var(--ease); }
-    .dock.show { transform:none; } .dock .cta { width:100%; height:48px; } footer { padding-bottom:96px; }
-  }
+@media (max-width:980px){
+  .sg{grid-template-columns:minmax(0,1fr)}
+  .info{position:static}
+  .svc{grid-template-columns:minmax(0,1fr)}
+  .flow{grid-template-columns:1fr 1fr;row-gap:30px}
+  .contact{grid-template-columns:minmax(0,1fr)}
+  .contact>*{min-width:0}
+}
+@media (max-width:640px){
+  .hud{display:none}
+  .top .cta.sm{display:none}
+  .dock{display:block}
+  .chap{bottom:110px}
+  .chap .eb{font-size:12px;margin-bottom:12px}
+  .chap p{font-size:15px}
+  .meter{top:78px;bottom:auto}
+  .meter b{font-size:22px}
+  .cue{display:none}
+  .f2{grid-template-columns:1fr;gap:0}
+  .flow{grid-template-columns:1fr}
+  footer{padding-bottom:120px}
+}
+@media (prefers-reduced-motion:reduce){.grain,.marq div,.cue s{animation:none}}
 </style>
 </head>
 <body>
-<div id="intro"><div class="im"><b>BEZALEL</b><i>STUDIO</i><s></s></div></div>
-<div id="bar"></div><div id="glow"></div>
+<div id="loader"><div class="ld"><b>BEZALEL</b><i>STUDIO</i><div class="bar"><s id="ldBar"></s></div><em id="ldPct">0%</em></div></div>
 
 <header class="top" id="hdr"><div class="wrap">
-  <a class="mark" href="#top" aria-label="BEZALEL STUDIO"><b>BEZALEL</b><i>STUDIO</i></a>
+  <a class="mark" href="#story" aria-label="BEZALEL STUDIO"><b>BEZALEL</b><i>STUDIO</i></a>
   <nav>
     <button class="lang" id="langBtn" type="button">EN</button>
     <a class="cta sm" href="#contact" data-t="navCta"></a>
   </nav>
 </div></header>
 
-<main id="top">
-  <div class="hero"><div class="wrap">
-    <div>
-      <div class="eyebrow" data-t="heroEyebrow"></div>
-      <h1 class="serif" id="heroTitle"></h1>
-      <p class="lead" data-t="heroLead"></p>
-      <div class="row"><a class="cta" href="#contact" data-t="heroCta"></a><a class="ghost" href="#services" data-t="heroMore"></a></div>
+<main>
+  <section id="story" aria-label="">
+    <div class="pin">
+      <canvas id="seq" role="img"></canvas>
+      <div class="shade"></div>
+      <div class="grain"></div>
+      <div id="chaps"></div>
+      <ul class="hud" id="hud"></ul>
+      <div class="meter"><span class="stg" id="mStage"></span><div class="tr"><s id="mBar"></s></div><b id="mPct">0%</b></div>
+      <div class="cue" id="cue"><span data-t="cue"></span><s></s></div>
     </div>
-    <div class="stage" id="stage">
-      <canvas id="scene" aria-label="Interactive 3D interior"></canvas>
-      <div class="hint" data-t="dragHint"></div>
-      <div class="styles" id="styleBar"></div>
-    </div>
-  </div><div class="scrolldown"></div></div>
+  </section>
 
   <div class="marq" aria-hidden="true"><div id="marq"></div></div>
 
-  <section class="light" id="services"><div class="wrap">
-    <div class="kicker rv" data-t="svcKick"></div>
-    <h2 class="serif rv" data-t="svcTitle"></h2>
+  <section class="blk" id="styles"><div class="wrap">
+    <div class="kick rv" data-t="stKick"></div>
+    <h2 class="h2 rv" id="stTitle"></h2>
+    <p class="sub rv" data-t="stSub"></p>
+    <div class="sg">
+      <div class="rv">
+        <div class="viewer" id="viewer">
+          <div class="after"><img id="imA" alt=""><img id="imB" alt="" class="fade"></div>
+          <div class="before"><img id="imRaw" alt=""></div>
+          <div class="hdl" id="hdl" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"></div>
+          <span class="tag b" data-t="before"></span><span class="tag a" data-t="after"></span>
+        </div>
+        <div class="chips" id="chips" role="tablist"></div>
+      </div>
+      <div class="info rv" id="info"></div>
+    </div>
+  </div></section>
+
+  <section class="blk" id="services"><div class="wrap">
+    <div class="kick rv" data-t="svcKick"></div>
+    <h2 class="h2 rv" id="svcTitle"></h2>
     <p class="sub rv" data-t="svcSub"></p>
     <div class="svc" id="svcGrid"></div>
   </div></section>
 
-  <section id="process"><div class="wrap">
-    <div class="kicker rv" data-t="stepKick"></div>
-    <h2 class="serif rv" data-t="stepTitle"></h2>
-    <p class="sub rv" data-t="stepSub"></p>
-    <div class="flow" id="flow"></div>
-    <div style="margin-top:72px" class="rv">
-      <div class="kicker" data-t="areaTitle"></div>
+  <section class="blk" id="process" style="padding-top:0"><div class="wrap">
+    <div class="kick rv" data-t="stepKick"></div>
+    <h2 class="h2 rv" id="stepTitle"></h2>
+    <div class="flow rv" id="flow"></div>
+    <div class="rv" style="margin-top:64px">
+      <div class="kick" data-t="areaTitle"></div>
       <div class="areas" id="areaList"></div>
     </div>
   </div></section>
 
-  <div class="state"><div class="wrap"><p class="rv" id="stateLine"></p></div></div>
+  <div class="quote"><div class="wrap"><p class="rv" id="quote"></p></div></div>
 
-  <section class="light" id="contact"><div class="wrap contact">
+  <section class="blk" id="contact"><div class="wrap contact">
     <div class="pitch rv">
-      <div class="kicker" data-t="formKick"></div>
-      <h2 class="serif" data-t="formTitle"></h2>
-      <p data-t="formSub"></p>
+      <div class="kick" data-t="formKick"></div>
+      <h2 class="h2" id="formTitle"></h2>
+      <p class="sub" data-t="formSub"></p>
       <ul id="pitchList"></ul>
       <div class="picked" id="picked"></div>
     </div>
@@ -272,10 +326,12 @@
           <div><label for="fProperty" data-t="fProperty"></label><select id="fProperty" name="property_type"></select></div>
           <div><label for="fArea" data-t="fArea"></label><input id="fArea" name="area" type="number" inputmode="numeric" min="1" dir="ltr"></div>
         </div>
+        <label for="fStyle" data-t="fStyle"></label><select id="fStyle" name="style"></select>
         <label for="fMsg" data-t="fMsg"></label><textarea id="fMsg" name="message"></textarea>
         <div class="hp" aria-hidden="true"><label for="fWeb">Website</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
         <button class="cta" type="submit" id="fSend" data-t="fSend"></button>
         <div class="fmsg" id="fErr" role="alert"></div>
+        <div class="note" id="fNote"></div>
       </div>
     </form>
   </div></section>
@@ -287,96 +343,337 @@
 </div></footer>
 <div class="dock" id="dock"><a class="cta" href="#contact" data-t="heroCta"></a></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-/* Hosted on GitHub Pages (opens inside Facebook / Instagram). The form goes straight to the CRM intake. */
+/* BEZALEL STUDIO landing page. Hosted on GitHub Pages; the form posts straight to the CRM intake. */
 var EXEC_URL = 'https://script.google.com/macros/s/AKfycbyttsDZlKQkja_eC4jn0kz23cMjsGSoLK-rOJqvYUR5D5SICkVYQ9n-W7IdvWd1_-oG8w/exec';
 var SITE_KEY = 'bzs_b0a1dd3d58e78577846f1dc0';
+var LIVE_HOST = 'bezalelstudio06-creator.github.io';
+var LIVE = location.hostname === LIVE_HOST;
+var NF = 40;
+var STYLES = [{"id":"modern","n_ar":"مودرن","n_en":"Modern","tag_ar":"خطوط نظيفة، دفء خشب، وإضاءة مخفية","tag_en":"Clean lines, warm wood, hidden light","sum_ar":"مساحة هادئة بخطوط مستقيمة وألوان محايدة دافئة، خشب داكن وأسطح لامعة، مع إضاءة مخفية في السقف.","sum_en":"A clean-lined, uncluttered interior rooted in 20th-century modernism: rectilinear forms, honest materials, neutral warm palette and integrated lighting.","sig_ar":["حائط شرائح خشب جوز","سقف جبس بإضاءة مخفية","كنبة واطية بخطوط مستقيمة","بورسلين فورمات كبيرة"],"sig_en":["Walnut slat feature wall","Cove-lit gypsum ceiling","Low track-arm sofa","Black + walnut + greige contrast"],"pal":[["Warm white","#E7E1D7"],["Greige","#CFC8BC"],["Walnut","#7C5A3E"],["Charcoal","#2B2B2B"],["Cognac","#8E5532"],["Brushed brass","#C9A24D"]]},{"id":"contemporary","n_ar":"كونتمبوراري","n_en":"Contemporary","tag_ar":"منحنيات ناعمة وخامات طبيعية بروح اليوم","tag_en":"Soft curves and natural textures, today","sum_ar":"أشكال منحنية وأقمشة بوكليه وألوان ترابية دافئة، تجاليد مضلّعة وإضاءة نحتية — أحدث اتجاهات التصميم.","sum_en":"The design language of right now: soft curves, organic silhouettes, tactile natural materials and warm earthy neutrals.","sig_ar":["كنبة منحنية بوكليه","تجاليد مضلّعة","ترافرتين وخشب جوز","نجفة كرات أوبال"],"sig_en":["Curved boucle sofa","Fluted wall panel","Travertine","Globe cluster pendant"],"pal":[["Ivory","#EEE7DC"],["Sand","#DCD2C5"],["Travertine","#D9C9B0"],["Mocha","#6E4E36"],["Terracotta","#B86F4C"],["Bronze","#5A4632"]]},{"id":"minimalist","n_ar":"مينيمال","n_en":"Minimalist","tag_ar":"أقل عناصر… أكبر إحساس بالمساحة","tag_en":"Fewer things, more space","sum_ar":"كل عنصر له وظيفة، تخزين مخفي، ألوان فاتحة جداً وأسطح نظيفة بدون زحمة — هدوء كامل.","sum_en":"A reduction to essentials: very few pieces, almost no decoration, hidden storage and monochrome light surfaces.","sig_ar":["أسطح فاضية تماماً","أبيض على أبيض","إضاءة خطية مدفونة","تخزين مخفي"],"sig_en":["Empty surfaces","White monochrome","Slot lighting","Monolithic coffee table"],"pal":[["Snow","#F1EFEA"],["Bone","#E6E2DA"],["Concrete","#CBC7C0"],["Pale stone","#ECE9E3"],["Black","#2A2826"]]},{"id":"modern_classic","n_ar":"نيو كلاسيك مودرن","n_en":"Modern Classic","tag_ar":"فخامة الكلاسيك بهدوء المودرن","tag_en":"Classic elegance, modern calm","sum_ar":"بانوهات وكرانيش جبس رفيعة، باركيه سمكة، كنب أنيق بأرجل ذهبي، ونجفة مودرن — أناقة بدون مبالغة.","sum_en":"Classic elegance edited through a modern lens: slim wall moldings, cornices and herringbone parquet combined with tailored furniture, modern lighting and a soft neutral palette..","sig_ar":["بانوهات جبس رفيعة","باركيه سمكة","نجفة حلقة ذهبي","أرجل ذهبي رفيعة"],"sig_en":["Box moldings","Herringbone parquet","Ring chandelier","Gold slim legs"],"pal":[["Ivory","#E9E2D6"],["Greige","#DAD1C4"],["Oak","#B48E63"],["Calacatta","#EEEAE4"],["Sage","#7D8B79"],["Gold","#C9A24D"]]},{"id":"neoclassical","n_ar":"نيو كلاسيك","n_en":"Neoclassical","tag_ar":"تماثل، أعمدة، وكرانيش — فخامة كلاسيكية كاملة","tag_en":"Symmetry, columns, crystal","sum_ar":"أعمدة وبيلاسترات، أسقف بالسقف المقسّم، رخام بإطار، نجفة كريستال وكنب كلاسيك بأرجل مخروطة — تماثل كامل.","sum_en":"Grand classical interior based on Greco-Roman proportion: strict symmetry, pilasters, deep cornices, coffered ceilings, paneled walls with chair rail, marble floors with borders and refined traditional furniture..","sig_ar":["أعمدة وبيلاسترات","سقف مقسّم (كوفر)","نجفة كريستال","تماثل كامل"],"sig_en":["Pilasters","Coffered ceiling","Crystal chandelier","Marble with border"],"pal":[["Cream","#EEE7D9"],["Ivory","#F2ECE1"],["Marble","#F0EBE3"],["Walnut border","#7A6A55"],["Gold","#D4AF37"],["Muted blue","#5D6F8B"]]},{"id":"industrial","n_ar":"إندستريال","n_en":"Industrial","tag_ar":"طوب ظاهر، حديد أسود، وخامات خام","tag_en":"Exposed brick, black steel, raw finishes","sum_ar":"حائط طوب ظاهر، سقف خرسانة ومواسير ظاهرة، شبابيك حديد مقسّمة، جلد كونياك ولمبات إديسون.","sum_en":"Loft character inspired by converted factories: exposed brick and concrete, visible services, black steel, reclaimed wood, leather and warm filament lighting in an open layout..","sig_ar":["حائط طوب ظاهر","مواسير وتكييف ظاهر","شباك حديد مقسّم","لمبات إديسون"],"sig_en":["Exposed brick","Exposed ducts","Black grid windows","Cognac leather"],"pal":[["Brick","#7E3A27"],["Concrete","#8F8B85"],["Charcoal","#2A2A2A"],["Reclaimed wood","#6A4B33"],["Cognac","#8B4A2B"],["Amber","#FFB766"]]},{"id":"scandinavian","n_ar":"إسكندنافي","n_en":"Scandinavian","tag_ar":"أبيض، خشب فاتح، وضوء طبيعي","tag_en":"White, pale oak and daylight","sum_ar":"حوائط بيضاء وأرضية خشب فاتح، فرش بسيط عملي بأرجل خشب، أقمشة دافية ونباتات — راحة ودفء.","sum_en":"Nordic, light-filled and practical: white walls, pale oak, functional furniture with tapered wooden legs, cosy wool and linen textiles and plants.","sig_ar":["أبيض وخشب فاتح","أرجل خشب مخروطة","أقمشة صوف دافية","نباتات وضوء طبيعي"],"sig_en":["White + pale oak","Tapered wood legs","Dome pendant","Wool throws"],"pal":[["White","#F4F2EE"],["Light grey","#C8CAC8"],["Pale oak","#D6BD96"],["Cream","#EDE8DF"],["Camel","#C49A6C"],["Sage","#8A9A93"]]},{"id":"japandi","n_ar":"جاباندي","n_en":"Japandi","tag_ar":"هدوء ياباني بدفء إسكندنافي","tag_en":"Japanese calm, Nordic warmth","sum_ar":"فرش واطي بإطارات خشب، حوائط لايم واش ترابية، سقف شرائح خشب، فانوس ورق وزخارف طبيعية قليلة.","sum_en":"A hybrid of Japanese minimalism and Scandinavian warmth: low-profile wooden furniture, earthy limewashed walls, natural textures, a few handcrafted objects and serene balance..","sig_ar":["فرش واطي بإطار خشب","حوائط لايم واش","فانوس ورق","سقف شرائح خشب"],"sig_en":["Low wood-frame furniture","Limewash walls","Paper lantern","Wood slat ceiling"],"pal":[["Limewash","#E5DDD0"],["Oat","#D9D0C2"],["Oak","#C9AD88"],["Dark wood","#5E4634"],["Olive","#9A8B74"],["Ink","#2B2926"]]},{"id":"boho","n_ar":"بوهو","n_en":"Bohemian (Boho)","tag_ar":"ألوان دافية، نباتات، وروح حرة","tag_en":"Warm colours, plants, free spirit","sum_ar":"طبقات من الأقمشة والسجاد المنقوش، راتان وخشب، نباتات كتير وألوان صدئ وخردلي وزيتي — مساحة مليانة حياة.","sum_en":"Free-spirited, collected and layered: warm earthy colours, patterned textiles, rattan and wood, many plants and handmade, travel-found objects arranged eclectically..","sig_ar":["سجاد وأقمشة منقوشة","راتان وخشب","نباتات كتير","صدئ وخردلي وزيتي"],"sig_en":["Patterned layered textiles","Rattan","Abundant plants","Rust/mustard/olive palette"],"pal":[["Warm sand","#E9D8C1"],["Cream","#E7D8C0"],["Wood","#A97E55"],["Rattan","#C4965E"],["Rust","#C2703F"],["Mustard","#D9A441"]]},{"id":"mediterranean","n_ar":"متوسطي","n_en":"Mediterranean","tag_ar":"أقواس، تيراكوتا، وروح البحر","tag_en":"Arches, terracotta and the sea","sum_ar":"حوائط ستوكو بيضاء، أقواس ونيشات، أرضية تيراكوتا، كمرات خشب غامق ولمسات أزرق — صيف دايم.","sum_en":"Sun-washed coastal living from Spain, Italy and Greece: textured white stucco, arches and niches, terracotta floors, dark timber beams, wrought iron and blue accents with abundant natural light..","sig_ar":["أقواس ونيشات","أرضية تيراكوتا","كمرات خشب غامق","لمسات أزرق"],"sig_en":["Arches","Terracotta floor","Timber beams","White stucco"],"pal":[["Stucco white","#F3EEE4"],["Sand","#E9E1D3"],["Terracotta","#B5643E"],["Dark timber","#5E412B"],["Aegean blue","#2F5D8A"],["Sky blue","#7FA7C9"]]},{"id":"art_deco","n_ar":"آرت ديكو","n_en":"Art Deco","tag_ar":"هندسة جريئة، نحاس، ومخمل","tag_en":"Bold geometry, brass and velvet","sum_ar":"ألوان عميقة (كحلي وزمردي)، تجاليد مضلعة بخطوط نحاس، أرضية رخام شطرنج، مرايا شمس وكنب مخمل منحني — فخامة العشرينات.","sum_en":"1920s-30s glamour: bold geometry (fans, sunbursts, chevrons, stepped forms), strong symmetry, rich deep colours, lacquer, velvet, marble and polished brass..","sig_ar":["مرآة شمس نحاس","رخام شطرنج","كنبة مخمل منحنية","ألوان كحلي وزمردي"],"sig_en":["Sunburst/fan motifs","Brass inlays","Checkerboard marble","Curved velvet sofa"],"pal":[["Midnight navy","#1E2C38"],["Ivory","#F1EEE8"],["Black","#121212"],["Brass","#C9A24D"],["Emerald","#2D6A55"],["Blush","#D49A8E"]]},{"id":"rustic","n_ar":"ريفي","n_en":"Rustic","tag_ar":"حجر وخشب طبيعي ودفء البيت","tag_en":"Stone, timber and warmth","sum_ar":"حائط حجر طبيعي، كمرات خشب ضخمة، أرضية خشب عريض معتّق، جلد وصوف وإضاءة دافية — دفء الريف.","sum_en":"Countryside warmth: natural stone, heavy exposed timber, wide distressed floorboards, handcrafted chunky furniture, leather and wool, with warm low lighting..","sig_ar":["حائط حجر طبيعي","كمرات خشب ضخمة","أرضية خشب عريض معتّق","جلد وصوف"],"sig_en":["Stone wall","Exposed beams","Wide distressed floor","Chunky wood table"],"pal":[["Warm plaster","#E4D9C7"],["Stone","#A39A8D"],["Aged oak","#8B6A4A"],["Dark timber","#5C4330"],["Rust","#8C3B2A"],["Moss","#5E6B4F"]]}];
+var LISTS = {"location":[{"v":"New Cairo","ar":"القاهرة الجديدة"},{"v":"Mostakbal City","ar":"مدينة المستقبل"},{"v":"Cairo","ar":"القاهرة"},{"v":"Giza","ar":"الجيزة"},{"v":"6th of October","ar":"السادس من أكتوبر"},{"v":"Sheikh Zayed","ar":"الشيخ زايد"},{"v":"Shorouk","ar":"الشروق"},{"v":"Obour","ar":"العبور"},{"v":"New Capital","ar":"العاصمة الإدارية"},{"v":"North Coast","ar":"الساحل الشمالي"},{"v":"Other","ar":"أخرى"}],"service":[{"v":"Interior Design","ar":"تصميم داخلي"},{"v":"Architecture","ar":"عمارة"},{"v":"3D Visualization","ar":"إظهار ثلاثي الأبعاد"},{"v":"Full Finishing","ar":"تشطيب كامل"},{"v":"Construction","ar":"إنشاءات"},{"v":"Renovation","ar":"تجديد"},{"v":"Design + Execution","ar":"تصميم وتنفيذ"},{"v":"Consultation","ar":"استشارة"},{"v":"Site Supervision","ar":"إشراف موقع"},{"v":"Project Management","ar":"إدارة مشروع"},{"v":"Other","ar":"أخرى"}],"property":[{"v":"Apartment","ar":"شقة"},{"v":"Villa","ar":"فيلا"},{"v":"Duplex","ar":"دوبلكس"},{"v":"Penthouse","ar":"بنتهاوس"},{"v":"Chalet","ar":"شاليه"},{"v":"Office","ar":"مكتب"},{"v":"Retail","ar":"محل تجاري"},{"v":"Commercial","ar":"تجاري"},{"v":"Restaurant","ar":"مطعم"},{"v":"Clinic","ar":"عيادة"},{"v":"Administrative","ar":"إداري"},{"v":"Other","ar":"أخرى"}]};
+
 var BOOT = (function () {
   var q = new URLSearchParams(location.search), utm = {};
   ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
     var v = q.get(k); if (v) utm[k] = v.slice(0, 150);
   });
-  // No UTM tags but opened inside the Instagram / Facebook app: still record where the visitor came from.
   if (!utm.utm_source) {
     var ua = navigator.userAgent || '';
     if (/Instagram/i.test(ua)) utm.utm_source = 'instagram';
     else if (/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua) || q.get('fbclid')) utm.utm_source = 'facebook';
   }
-  return { utm: utm, lang: q.get('lang') === 'en' ? 'en' : 'ar', lists: {"location": [{"v": "New Cairo", "ar": "القاهرة الجديدة"}, {"v": "Mostakbal City", "ar": "مدينة المستقبل"}, {"v": "Cairo", "ar": "القاهرة"}, {"v": "Giza", "ar": "الجيزة"}, {"v": "6th of October", "ar": "السادس من أكتوبر"}, {"v": "Sheikh Zayed", "ar": "الشيخ زايد"}, {"v": "Shorouk", "ar": "الشروق"}, {"v": "Obour", "ar": "العبور"}, {"v": "New Capital", "ar": "العاصمة الإدارية"}, {"v": "North Coast", "ar": "الساحل الشمالي"}, {"v": "Other", "ar": "أخرى"}], "service": [{"v": "Interior Design", "ar": "تصميم داخلي"}, {"v": "Architecture", "ar": "عمارة"}, {"v": "3D Visualization", "ar": "إظهار ثلاثي الأبعاد"}, {"v": "Full Finishing", "ar": "تشطيب كامل"}, {"v": "Construction", "ar": "إنشاءات"}, {"v": "Renovation", "ar": "تجديد"}, {"v": "Design + Execution", "ar": "تصميم وتنفيذ"}, {"v": "Consultation", "ar": "استشارة"}, {"v": "Site Supervision", "ar": "إشراف موقع"}, {"v": "Project Management", "ar": "إدارة مشروع"}, {"v": "Other", "ar": "أخرى"}], "property": [{"v": "Apartment", "ar": "شقة"}, {"v": "Villa", "ar": "فيلا"}, {"v": "Duplex", "ar": "دوبلكس"}, {"v": "Penthouse", "ar": "بنتهاوس"}, {"v": "Chalet", "ar": "شاليه"}, {"v": "Office", "ar": "مكتب"}, {"v": "Retail", "ar": "محل تجاري"}, {"v": "Commercial", "ar": "تجاري"}, {"v": "Restaurant", "ar": "مطعم"}, {"v": "Clinic", "ar": "عيادة"}, {"v": "Administrative", "ar": "إداري"}, {"v": "Other", "ar": "أخرى"}]} };
+  return { utm: utm, lang: q.get('lang') === 'en' ? 'en' : 'ar' };
 })();
-var ICON = [
-  '<svg viewBox="0 0 48 48"><path d="M6 42h36M10 42V18l14-10 14 10v24M20 42V28h8v14M24 8v-4"/></svg>',
-  '<svg viewBox="0 0 48 48"><path d="M8 30v-8a4 4 0 014-4h24a4 4 0 014 4v8M6 30h36v8H6zM10 38v4M38 38v4M16 18v-6h16v6"/></svg>',
-  '<svg viewBox="0 0 48 48"><path d="M8 40h32M12 40V24h8v16M28 40V12h8v28M12 24l8-8M6 14l6-6 6 6"/></svg>'
-];
+
 var T = {
   ar: {
-    navCta: 'اطلب استشارة', heroEyebrow: 'معمار · تصميم داخلي · تشطيبات راقية',
-    heroTitle: ['مساحتك،', '<em>بتفاصيل</em> تليق بيك.'],
-    heroLead: 'بيزاليل ستوديو بيصمم وينفذ بيتك من أول الفكرة لحد التسليم: مخططات مدروسة، تصميم داخلي على ذوقك، وتشطيب بتنفيذ هندسي وإشراف مباشر.',
-    heroCta: 'احجز استشارة مجانية', heroMore: 'خدماتنا', dragHint: 'اسحب ولف الغرفة', styleLbl: 'جرّب ستايل مختلف',
-    styles: { modern: 'مودرن داكن', classic: 'كلاسيك دافئ', minimal: 'مينيمال فاتح' },
-    marq: ['Architecture', 'تصميم معماري', 'Interior Design', 'تصميم داخلي', 'Fine Finishes', 'تشطيبات راقية'],
-    svcKick: 'خدماتنا', svcTitle: 'ثلاث خدمات، فريق واحد مسؤول', svcSub: 'مش محتاج تنسّق بين مصمم ومقاول. إحنا بنمسك المشروع كله ونتحاسب على النتيجة.',
+    navCta: 'استشارة مجانية', heroCta: 'احجز استشارة مجانية', cue: 'انزل بالراحة',
+    storyLabel: 'شقة بتتشطب من الطوب الأحمر لحد التسليم',
+    chapters: [
+      ['01 · طوب أحمر', 'هاتها <b>على الطوب.</b>', 'شقتك لسه على الطوب الأحمر؟ انزل بالراحة… وشوفها بتتشطّب قدامك.'],
+      ['02 · التأسيس', 'التأسيس <b>صح من الأول.</b>', 'مسارات كهرباء وتكييف مرسومة ومتراجعة — قبل ما أي محارة تتحط.'],
+      ['03 · المحارة', 'محارة <b>على القدّة.</b>', 'زوايا قايمة وأسطح مستوية… الأساس اللي أي تشطيب بيعيش عليه.'],
+      ['04 · أرضيات وأسقف', 'أرضية بتلمع. <b>سقف بينوّر.</b>', 'بورسلين فورمات كبيرة، جبس بورد بإضاءة مخفية، وألوميتال قطاعات رفيعة.'],
+      ['05 · دهانات وتجاليد', 'التفاصيل <b>هي التصميم.</b>', 'دهانات، تجاليد خشب، ووزرات — كل بند متنفّذ بمقاسه.'],
+      ['06 · فرش وإضاءة', 'وبعدين… <b>بيتك.</b>', 'فرش وإضاءة على ذوقك، من نفس الفريق وبنفس الإشراف.'],
+      ['07 · التسليم', 'مفتاحك <b>جاهز.</b>', 'من الطوب الأحمر للمفتاح — فريق واحد مسؤول قدامك.']
+    ],
+    stages: ['طوب أحمر', 'تأسيس', 'محارة', 'أرضيات وأسقف', 'دهانات', 'فرش وإضاءة', 'تسليم'],
+    seeStyles: 'شوف الـ 12 ستايل',
+    marq: ['Architecture', 'عمارة', 'Interior Design', 'تصميم داخلي', 'Fine Finishes', 'تشطيبات راقية', 'Turnkey', 'من الطوب للمفتاح'],
+    stKick: 'الستايلات', stTitle: 'نفس الشقة. <b>12 ستايل.</b>', stSub: 'اختار الستايل اللي شبهك، واسحب الخط عشان تقارن الطوب الأحمر بالتشطيب النهائي.',
+    before: 'قبل', after: 'بعد', pick: 'عايز الستايل ده', palette: 'الألوان', sig: 'أهم ما يميّزه',
+    svcKick: 'خدماتنا', svcTitle: 'ثلاث خدمات، <b>فريق واحد</b> مسؤول', svcSub: 'مش محتاج تنسّق بين مصمم ومقاول. إحنا بنمسك المشروع كله ونتحاسب على النتيجة.',
     svc: [
       ['التصميم المعماري', 'مخططات وواجهات مدروسة لاستخدامك الفعلي للمكان.', ['مخططات معمارية وتوزيع فراغات', 'واجهات ومناظير ثلاثية الأبعاد', 'لوحات تنفيذية كاملة']],
       ['التصميم الداخلي', 'تصميم داخلي متكامل تشوفه قبل ما يتنفذ.', ['مود بورد واختيار الخامات', 'رندر واقعي لكل غرفة', 'تفاصيل الأثاث والإضاءة']],
       ['التنفيذ والتشطيب', 'تنفيذ بإشراف مهندسين وجدول زمني واضح.', ['مقايسة تفصيلية بالبنود', 'إشراف يومي في الموقع', 'استلام على مراحل وضبط جودة']]
     ],
-    stepKick: 'طريقة الشغل', stepTitle: 'من الفكرة للمفتاح', stepSub: 'أربع خطوات واضحة، وكل خطوة بتتوثق.',
+    stepKick: 'طريقة الشغل', stepTitle: 'من الفكرة <b>للمفتاح</b>',
     steps: [['استشارة ومعاينة', 'بنسمع احتياجك ونعاين المكان ونحدد النطاق.'], ['تصميم وعرض سعر', 'تصميم مبدئي ومقايسة تفصيلية بالبنود والكميات.'], ['تنفيذ بإشراف', 'تنفيذ على مراحل بتقارير متابعة منتظمة.'], ['تسليم واستلام', 'مراجعة نهائية وتسليم مطابق للتصميم.']],
-    areaTitle: 'مناطق عملنا', areasFallback: ['القاهرة الجديدة', 'مدينة المستقبل', 'الشيخ زايد', 'القاهرة الكبرى'],
-    state: 'التفاصيل مش إضافة على التصميم. <b>التفاصيل هي التصميم.</b>',
-    formKick: 'ابدأ مشروعك', formTitle: 'احكيلنا عن مشروعك', formSub: 'سيب بياناتك وهنتواصل معاك لتحديد ميعاد الاستشارة.',
+    areaTitle: 'مناطق عملنا',
+    quote: 'التفاصيل مش إضافة على التصميم. <b>التفاصيل هي التصميم.</b>',
+    formKick: 'ابدأ مشروعك', formTitle: 'احكيلنا عن <b>مشروعك</b>', formSub: 'سيب بياناتك وهنتواصل معاك لتحديد ميعاد الاستشارة.',
     pitch: ['الاستشارة الأولى من غير التزام', 'عرض سعر تفصيلي بالبنود', 'مهندس مسؤول عن مشروعك من أول يوم'],
-    picked: 'الستايل اللي اخترته: ', fName: 'الاسم *', fPhone: 'رقم الموبايل *', fService: 'الخدمة المطلوبة', fLocation: 'المنطقة', fProperty: 'نوع العقار', fArea: 'المساحة (م²)', fMsg: 'تفاصيل إضافية',
-    fSend: 'ابعت الطلب', sending: 'جاري الإرسال...', choose: 'اختر...',
+    picked: 'الستايل اللي اخترته: ', fName: 'الاسم *', fPhone: 'رقم الموبايل *', fService: 'الخدمة المطلوبة', fLocation: 'المنطقة', fProperty: 'نوع العقار', fArea: 'المساحة (م²)', fStyle: 'الستايل المفضّل', fMsg: 'تفاصيل إضافية',
+    fSend: 'ابعت الطلب', sending: 'جاري الإرسال...', choose: 'اختر...', noStyle: 'لسه مش متأكد',
     errName: 'اكتب اسمك.', errPhone: 'اكتب رقم موبايل صحيح.', errSend: 'حصلت مشكلة في الإرسال. حاول تاني.',
+    preview: 'دي نسخة معاينة، فالطلب ما اتبعتش. الفورم هيشتغل بعد نشر الموقع.',
     doneTitle: 'وصلنا طلبك', doneBody: 'هنتواصل معاك في أقرب وقت لتحديد ميعاد الاستشارة.', footNote: 'القاهرة الكبرى، مصر'
   },
   en: {
-    navCta: 'Book a consultation', heroEyebrow: 'Architecture · Interior Design · Fine Finishes',
-    heroTitle: ['Your space,', '<em>detailed</em> the way you live.'],
-    heroLead: 'BEZALEL STUDIO designs and builds your home from first idea to handover: considered plans, interiors shaped around you, and finishing delivered under direct engineering supervision.',
-    heroCta: 'Book a free consultation', heroMore: 'Our services', dragHint: 'Drag to rotate the room', styleLbl: 'TRY A DIFFERENT STYLE',
-    styles: { modern: 'Modern Dark', classic: 'Warm Classic', minimal: 'Light Minimal' },
-    marq: ['Architecture', 'Considered plans', 'Interior Design', 'Spaces shaped around you', 'Fine Finishes', 'Engineered delivery'],
-    svcKick: 'What we do', svcTitle: 'Three services, one accountable team', svcSub: 'No coordinating between a designer and a contractor. We own the whole project and answer for the result.',
+    navCta: 'Free consultation', heroCta: 'Book a free consultation', cue: 'Scroll slowly',
+    storyLabel: 'An apartment finished from red brick to handover',
+    chapters: [
+      ['01 · Red brick', 'Bring it <b>raw.</b>', 'Still bare red brick? Scroll slowly and watch it finish in front of you.'],
+      ['02 · MEP', 'Done right <b>underneath.</b>', 'Electrical and HVAC routes drawn and checked before any plaster goes on.'],
+      ['03 · Plaster', 'True to <b>the level.</b>', 'Square corners and flat walls: the base every finish depends on.'],
+      ['04 · Floors & ceilings', 'Floors that shine. <b>Ceilings that glow.</b>', 'Large-format porcelain, gypsum ceilings with hidden light, slim aluminium.'],
+      ['05 · Paint & cladding', 'Details <b>are the design.</b>', 'Paint, wood cladding and skirting, every item built to size.'],
+      ['06 · Furniture & light', 'And then… <b>home.</b>', 'Furniture and lighting to your taste, same team, same supervision.'],
+      ['07 · Handover', 'Your keys <b>are ready.</b>', 'From red brick to keys, one team accountable to you.']
+    ],
+    stages: ['Red brick', 'MEP', 'Plaster', 'Floors & ceilings', 'Paint', 'Furniture & light', 'Handover'],
+    seeStyles: 'See the 12 styles',
+    marq: ['Architecture', 'Considered plans', 'Interior Design', 'Spaces shaped around you', 'Fine Finishes', 'Engineered delivery', 'Turnkey', 'Brick to keys'],
+    stKick: 'Styles', stTitle: 'Same apartment. <b>12 styles.</b>', stSub: 'Pick the style that feels like you, then drag the line to compare bare brick with the finished room.',
+    before: 'Before', after: 'After', pick: 'I want this style', palette: 'Palette', sig: 'Signature',
+    svcKick: 'What we do', svcTitle: 'Three services, <b>one accountable team</b>', svcSub: 'No coordinating between a designer and a contractor. We own the whole project and answer for the result.',
     svc: [
       ['Architecture', 'Plans and elevations drawn around how you really use the space.', ['Architectural plans and space planning', 'Elevations and 3D views', 'Full working drawings']],
       ['Interior Design', 'Complete interiors you can see before anything is built.', ['Mood board and material selection', 'Realistic renders for every room', 'Furniture and lighting details']],
       ['Construction & Finishing', 'Delivery supervised by engineers on a clear schedule.', ['Itemised bill of quantities', 'Daily site supervision', 'Staged handover and quality checks']]
     ],
-    stepKick: 'How we work', stepTitle: 'From first idea to your keys', stepSub: 'Four clear steps, each one documented.',
+    stepKick: 'How we work', stepTitle: 'From first idea <b>to your keys</b>',
     steps: [['Consultation & site visit', 'We listen, visit the site and define the scope.'], ['Design & quotation', 'Concept design and an itemised quotation with quantities.'], ['Supervised delivery', 'Work in stages with regular progress reports.'], ['Handover', 'Final review and handover that matches the design.']],
-    areaTitle: 'Where we work', areasFallback: ['New Cairo', 'Mostakbal City', 'Sheikh Zayed', 'Greater Cairo'],
-    state: 'Details are not added to the design. <b>Details are the design.</b>',
-    formKick: 'Start your project', formTitle: 'Tell us about your project', formSub: 'Leave your details and we will call to arrange your consultation.',
+    areaTitle: 'Where we work',
+    quote: 'Details are not added to the design. <b>Details are the design.</b>',
+    formKick: 'Start your project', formTitle: 'Tell us about <b>your project</b>', formSub: 'Leave your details and we will call to arrange your consultation.',
     pitch: ['First consultation with no obligation', 'Itemised, transparent quotation', 'One engineer responsible for your project from day one'],
-    picked: 'Style you picked: ', fName: 'Name *', fPhone: 'Mobile number *', fService: 'Service needed', fLocation: 'Area', fProperty: 'Property type', fArea: 'Size (m²)', fMsg: 'Anything else',
-    fSend: 'Send request', sending: 'Sending...', choose: 'Select...',
+    picked: 'Style you picked: ', fName: 'Name *', fPhone: 'Mobile number *', fService: 'Service needed', fLocation: 'Area', fProperty: 'Property type', fArea: 'Size (m²)', fStyle: 'Preferred style', fMsg: 'Anything else',
+    fSend: 'Send request', sending: 'Sending...', choose: 'Select...', noStyle: 'Not sure yet',
     errName: 'Please enter your name.', errPhone: 'Please enter a valid mobile number.', errSend: 'Something went wrong. Please try again.',
+    preview: 'This is a preview, so nothing was sent. The form goes live when the site is published.',
     doneTitle: 'Request received', doneBody: 'We will contact you shortly to arrange your consultation.', footNote: 'Greater Cairo, Egypt'
   }
 };
-var lang = BOOT.lang || 'ar', styleKey = 'modern', stylePicked = false;
-var SW = { modern: '#2a2826', classic: '#8a6a47', minimal: '#efe9dd' };
-function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-function $(id) { return document.getElementById(id); }
-function observe(nodes) { nodes.forEach(function (n) { if (window.IO) window.IO.observe(n); else n.classList.add('in'); }); }
 
-function fillSelect(id, list) {
-  var sel = $(id), keep = sel.value, t = T[lang];
-  sel.innerHTML = '<option value="">' + t.choose + '</option>' + (list || []).map(function (o) {
+/* chapter windows on the 0..1 timeline (match the render sequence) */
+var CH = [[0.0, 0.085], [0.095, 0.235], [0.245, 0.425], [0.435, 0.575], [0.585, 0.695], [0.705, 0.9], [0.915, 1.2]];
+var lang = BOOT.lang, cur = 'modern', picked = false;
+
+function $(id) { return document.getElementById(id); }
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+function clamp(x, a, b) { return Math.max(a, Math.min(b, x)); }
+function words(html) {
+  // wrap words (keeping <b> groups) so each can animate on its own
+  return html.replace(/<b>(.*?)<\/b>|([^<\s]+)/g, function (m, bold, w) {
+    return bold ? '<b class="w">' + bold + '</b>' : '<span class="w">' + w + '</span>';
+  });
+}
+
+/* ================================================================ sequence */
+var SEQ = (function () {
+  var cv = $('seq'), cx = cv.getContext('2d'), imgs = new Array(NF), ok = new Array(NF).fill(false);
+  var set = null, W = 0, H = 0, dpr = 1, p = 0, want = 0, nLoaded = 0, onFirst = null;
+  function pickSet() { return innerHeight > innerWidth * 1.05 ? 'port' : 'land'; }
+  function url(i) { return 'frames/' + set + '/f' + ('00' + i).slice(-3) + '.webp'; }
+  function order() {
+    var o = [0, NF - 1], step = 16;
+    while (step >= 1) { for (var i = 0; i < NF; i += step) if (o.indexOf(i) < 0) o.push(i); step = step / 2 | 0; }
+    return o;
+  }
+  function load() {
+    imgs = new Array(NF); ok = new Array(NF).fill(false); nLoaded = 0;
+    var q = order(), active = 0, mySet = set;
+    function next() {
+      if (mySet !== set) return;
+      while (active < 4 && q.length) {
+        var i = q.shift(), im = new Image(); active++;
+        im.decoding = 'async';
+        (function (i, im) {
+          im.onload = function () { if (mySet !== set) return; imgs[i] = im; ok[i] = true; nLoaded++; active--;
+            if (nLoaded === 1 && onFirst) onFirst(); progress(); draw(); next(); };
+          im.onerror = function () { active--; next(); };
+        })(i, im);
+        im.src = url(i);
+      }
+    }
+    next();
+  }
+  function progress() { var e = new CustomEvent('seqprogress', { detail: nLoaded / NF }); window.dispatchEvent(e); }
+  function size() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    var s = pickSet();
+    if (s !== set) { set = s; load(); }
+    draw();
+  }
+  function nearest(i) {
+    for (var d = 0; d < NF; d++) { if (ok[i - d]) return i - d; if (ok[i + d]) return i + d; }
+    return -1;
+  }
+  function cover(im, alpha, zoom) {
+    var iw = im.naturalWidth, ih = im.naturalHeight, cw = cv.width, ch = cv.height;
+    var s = Math.max(cw / iw, ch / ih) * zoom, w = iw * s, h = ih * s;
+    var fx = set === 'land' ? 0.5 : 0.5, fy = 0.5;
+    var x = (cw - w) * fx, y = (ch - h) * fy;
+    cx.globalAlpha = alpha; cx.drawImage(im, x, y, w, h);
+  }
+  function draw() {
+    if (!W) return;
+    var f = p * (NF - 1), i = Math.floor(f), a = f - i, zoom = 1.0 + 0.07 * p;
+    var i0 = nearest(i); if (i0 < 0) return;
+    cx.globalAlpha = 1; cx.fillStyle = '#070707'; cx.fillRect(0, 0, cv.width, cv.height);
+    cover(imgs[i0], 1, zoom);
+    if (a > 0.001 && i + 1 < NF && ok[i + 1] && i0 === i) cover(imgs[i + 1], a, zoom);
+    cx.globalAlpha = 1;
+  }
+  function setP(v) { want = v; }
+  function tick() {
+    var d = want - p;
+    if (Math.abs(d) > 0.0004) { p += d * 0.16; draw(); }
+    else if (p !== want) { p = want; draw(); }
+    requestAnimationFrame(tick);
+  }
+  addEventListener('resize', size);
+  requestAnimationFrame(tick);
+  return { init: function (cb) { onFirst = cb; size(); }, set: setP, get: function () { return p; }, frameUrl: function (i, s) { return 'frames/' + (s || 'land') + '/f' + ('00' + i).slice(-3) + '.webp'; } };
+})();
+
+/* ================================================================ text */
+function paintChapters() {
+  var t = T[lang];
+  $('chaps').innerHTML = t.chapters.map(function (c, i) {
+    var extra = i === t.chapters.length - 1 ? '<div class="row"><a class="cta" href="#contact">' + esc(t.heroCta) + '</a><a class="ghost" href="#styles">' + esc(t.seeStyles) + '</a></div>' : '';
+    return '<div class="chap" data-i="' + i + '"><div class="eb">' + esc(c[0]) + '</div><h2>' + words(c[1]) + '</h2><p>' + esc(c[2]) + '</p>' + extra + '</div>';
+  }).join('');
+  $('hud').innerHTML = t.stages.map(function (s) { return '<li><i></i>' + esc(s) + '</li>'; }).join('');
+  $('story').setAttribute('aria-label', t.storyLabel);
+  $('seq').setAttribute('aria-label', t.storyLabel);
+}
+
+function storyProgress() {
+  var el = $('story'), r = el.getBoundingClientRect(), span = el.offsetHeight - innerHeight;
+  return clamp(-r.top / span, 0, 1);
+}
+
+var lastStage = -1;
+function onScroll() {
+  var sp = storyProgress();
+  var t = clamp((sp - 0.03) / 0.94, 0, 1);       // short hold at both ends
+  SEQ.set(t);
+  var chaps = document.querySelectorAll('.chap');
+  chaps.forEach(function (c, i) {
+    var w = CH[i], f = 0.03, o, k;
+    if (t < w[0] || t > w[1]) o = 0;
+    else o = Math.min(1, (t - w[0]) / f, (w[1] - t) / f);
+    if (i === 0 && t <= w[1] - f) o = 1;
+    o = clamp(o, 0, 1);
+    k = (t - w[0]) / (w[1] - w[0]);
+    c.style.opacity = o;
+    c.style.transform = 'translateY(' + ((1 - o) * 26 - clamp(k, 0, 1) * 18).toFixed(1) + 'px)';
+    c.classList.toggle('on', o > 0.6);
+    var ws = c.querySelectorAll('.w');
+    ws.forEach(function (w_, j) {
+      var d = clamp(o * 1.6 - j * 0.12, 0, 1);
+      w_.style.opacity = d; w_.style.transform = 'translateY(' + ((1 - d) * 40).toFixed(1) + 'px)';
+    });
+  });
+  var stage = 0; for (var s = 0; s < CH.length; s++) if (t >= CH[s][0] - 0.005) stage = s;
+  if (stage !== lastStage) {
+    lastStage = stage;
+    document.querySelectorAll('#hud li').forEach(function (li, i) { li.classList.toggle('on', i === stage); li.classList.toggle('past', i < stage); });
+    $('mStage').textContent = T[lang].stages[stage];
+  }
+  var pct = Math.round(t * 100);
+  $('mPct').textContent = pct + '%';
+  $('mBar').style.width = pct + '%';
+  $('cue').style.opacity = sp > 0.02 ? 0 : 1;
+  var y = scrollY;
+  $('hdr').classList.toggle('solid', y > $('story').offsetHeight - innerHeight * 0.6);
+  $('dock').classList.toggle('on', y > innerHeight * 0.6 && $('contact').getBoundingClientRect().top > innerHeight * 0.4);
+}
+
+/* ================================================================ styles gallery */
+var G = { pos: 62 };
+function styleById(id) { for (var i = 0; i < STYLES.length; i++) if (STYLES[i].id === id) return STYLES[i]; return STYLES[0]; }
+function paintChips() {
+  $('chips').innerHTML = STYLES.map(function (s, i) {
+    return '<button class="chip' + (s.id === cur ? ' on' : '') + '" role="tab" data-id="' + s.id + '" aria-selected="' + (s.id === cur) + '">' +
+      esc(lang === 'ar' ? s.n_ar : s.n_en) + '<small>' + ('0' + (i + 1)).slice(-2) + ' · ' + esc(s.n_en) + '</small></button>';
+  }).join('');
+}
+function paintInfo(anim) {
+  var s = styleById(cur), t = T[lang], i = STYLES.indexOf(s);
+  var html = '<span class="num">' + ('0' + (i + 1)).slice(-2) + ' / 12</span>' +
+    '<h3>' + esc(lang === 'ar' ? s.n_ar : s.n_en) + '</h3>' + (lang === 'ar' ? '<span class="en">' + esc(s.n_en) + '</span>' : '') +
+    '<div class="tg">' + esc(lang === 'ar' ? s.tag_ar : s.tag_en) + '</div>' +
+    '<p>' + esc(lang === 'ar' ? s.sum_ar : s.sum_en) + '</p>' +
+    '<div class="pal" aria-label="' + esc(t.palette) + '">' + s.pal.map(function (c) { return '<span><i style="background:' + c[1] + '"></i>' + c[1] + '</span>'; }).join('') + '</div>' +
+    '<ul class="sig">' + (lang === 'ar' ? s.sig_ar : s.sig_en).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
+    '<button class="cta" type="button" id="pickBtn">' + esc(t.pick) + '</button>';
+  var info = $('info'); info.innerHTML = html;
+  if (anim) { info.classList.remove('swap'); void info.offsetWidth; info.classList.add('swap'); }
+  $('pickBtn').onclick = function () { picked = true; $('fStyle').value = cur; paintPicked(); $('contact').scrollIntoView({ behavior: 'smooth' }); };
+}
+var front = 'imA';
+function showStyle(id, anim) {
+  cur = id;
+  var a = $(front), bId = front === 'imA' ? 'imB' : 'imA', b = $(bId), src = 'styles/' + id + '.webp';
+  if (a.getAttribute('src') !== src) {
+    b.onload = function () { b.classList.remove('fade'); a.classList.add('fade'); front = bId; };
+    b.src = src; b.alt = styleById(id).n_en + ' living room';
+  }
+  document.querySelectorAll('.chip').forEach(function (c) { var on = c.getAttribute('data-id') === id; c.classList.toggle('on', on); c.setAttribute('aria-selected', on); });
+  paintInfo(anim);
+}
+function setCut(pct) {
+  G.pos = clamp(pct, 0, 100);
+  var v = $('viewer');
+  v.style.setProperty('--pos', G.pos + '%');
+  v.style.setProperty('--cut', G.pos + '%');
+  $('hdl').setAttribute('aria-valuenow', Math.round(G.pos));
+}
+function initViewer() {
+  var v = $('viewer'), drag = false;
+  function at(e) {
+    var r = v.getBoundingClientRect(), x = (e.touches ? e.touches[0].clientX : e.clientX) - r.left;
+    var pct = x / r.width * 100;
+    setCut(document.documentElement.dir === 'rtl' ? 100 - pct : pct);
+  }
+  v.addEventListener('pointerdown', function (e) { drag = true; G.user = true; at(e); e.preventDefault(); });
+  addEventListener('pointermove', function (e) { if (drag) at(e); });
+  addEventListener('pointerup', function () { drag = false; });
+  addEventListener('pointercancel', function () { drag = false; });
+  $('hdl').addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      G.user = true;
+      var d = (e.key === 'ArrowRight' ? 5 : -5) * (document.documentElement.dir === 'rtl' ? -1 : 1);
+      setCut(G.pos + d); e.preventDefault();
+    }
+  });
+  $('chips').addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (b) showStyle(b.getAttribute('data-id'), true); });
+  $('imRaw').src = SEQ.frameUrl(0, 'land');
+  $('imA').src = 'styles/' + cur + '.webp';
+  setCut(62);
+  // one-time hint: sweep the handle when the viewer first comes into view
+  var seen = false;
+  new IntersectionObserver(function (es, ob) {
+    es.forEach(function (en) {
+      if (en.isIntersecting && !seen) {
+        seen = true; ob.disconnect();
+        var t0 = performance.now();
+        (function sweep(now) {
+          if (G.user) return;
+          var k = (now - t0) / 1600; if (k > 1) { setCut(62); return; }
+          setCut(62 + Math.sin(k * Math.PI * 2) * 22); requestAnimationFrame(sweep);
+        })(t0);
+      }
+    });
+  }, { threshold: 0.6 }).observe(v);
+}
+
+/* ================================================================ static sections */
+var ICON = [
+  '<svg viewBox="0 0 48 48" fill="none" stroke="#C9A24B" stroke-width="1.4"><path d="M6 42h36M10 42V18l14-10 14 10v24M20 42V28h8v14"/></svg>',
+  '<svg viewBox="0 0 48 48" fill="none" stroke="#C9A24B" stroke-width="1.4"><path d="M8 30v-8a4 4 0 014-4h24a4 4 0 014 4v8M6 30h36v8H6zM10 38v4M38 38v4"/></svg>',
+  '<svg viewBox="0 0 48 48" fill="none" stroke="#C9A24B" stroke-width="1.4"><path d="M8 40h32M12 40V24h8v16M28 40V12h8v28M12 24l8-8"/></svg>'
+];
+function fillSelect(id, list, first) {
+  var sel = $(id), keep = sel.value;
+  sel.innerHTML = '<option value="">' + esc(first || T[lang].choose) + '</option>' + (list || []).map(function (o) {
     return '<option value="' + esc(o.v) + '">' + esc(lang === 'ar' ? o.ar : o.v) + '</option>'; }).join('');
   sel.value = keep;
 }
 function paintPicked() {
   var p = $('picked');
-  if (!stylePicked) { p.style.display = 'none'; return; }
+  if (!picked || !$('fStyle').value) { p.style.display = 'none'; return; }
+  var s = styleById($('fStyle').value);
   p.style.display = 'block';
-  p.innerHTML = esc(T[lang].picked) + '<b>' + esc(T[lang].styles[styleKey]) + '</b>';
+  p.innerHTML = esc(T[lang].picked) + '<b>' + esc(lang === 'ar' ? s.n_ar : s.n_en) + '</b>';
 }
 function paint() {
   var t = T[lang];
@@ -384,228 +681,47 @@ function paint() {
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   $('langBtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
   document.querySelectorAll('[data-t]').forEach(function (n) { n.textContent = t[n.getAttribute('data-t')] || ''; });
-  $('heroTitle').innerHTML = t.heroTitle.map(function (l) { return '<span class="ln"><span>' + l + '</span></span>'; }).join('');
-  $('stateLine').innerHTML = t.state;
-  var m = t.marq.concat(t.marq).map(function (x, i) { return '<span>' + esc(x) + '</span><span>◆</span>'; }).join('');
+  $('stTitle').innerHTML = t.stTitle; $('svcTitle').innerHTML = t.svcTitle; $('stepTitle').innerHTML = t.stepTitle;
+  $('formTitle').innerHTML = t.formTitle; $('quote').innerHTML = t.quote;
+  var m = t.marq.concat(t.marq).map(function (w, i) { return '<span>' + esc(w) + '</span><em>✦</em>'; }).join('');
   $('marq').innerHTML = m + m;
-  $('styleBar').innerHTML = '<div class="lbl">' + esc(t.styleLbl) + '</div>' + Object.keys(t.styles).map(function (k) {
-    return '<button type="button" class="chip' + (k === styleKey ? ' on' : '') + '" data-style="' + k + '"><i style="background:' + SW[k] + '"></i>' + esc(t.styles[k]) + '</button>'; }).join('');
   $('svcGrid').innerHTML = t.svc.map(function (s, i) {
-    return '<article class="card rv" style="--d:' + (i * .12) + 's"><div class="no">0' + (i + 1) + '</div>' + ICON[i] + '<h3>' + esc(s[0]) + '</h3><p>' + esc(s[1]) + '</p><ul>' +
-      s[2].map(function (li) { return '<li>' + esc(li) + '</li>'; }).join('') + '</ul></article>'; }).join('');
-  $('flow').innerHTML = '<div class="rail"><i></i></div>' + t.steps.map(function (s, i) {
-    return '<div class="st rv" style="--d:' + (i * .14) + 's"><span class="n">0' + (i + 1) + '</span><h3>' + esc(s[0]) + '</h3><p>' + esc(s[1]) + '</p></div>'; }).join('');
-  var areas = (BOOT.lists.location || []).map(function (o) { return lang === 'ar' ? o.ar : o.v; });
-  if (!areas.length) areas = t.areasFallback;
-  $('areaList').innerHTML = areas.slice(0, 14).map(function (a) { return '<span>' + esc(a) + '</span>'; }).join('');
-  $('pitchList').innerHTML = t.pitch.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('');
-  fillSelect('fService', BOOT.lists.service); fillSelect('fLocation', BOOT.lists.location); fillSelect('fProperty', BOOT.lists.property);
-  paintPicked();
-  observe([].slice.call(document.querySelectorAll('#svcGrid .rv, #flow .rv')).concat([$('flow')]));
-  bindTilt();
+    return '<div class="card rv in"><div class="n">0' + (i + 1) + '</div>' + '<h3>' + esc(s[0]) + '</h3><p>' + esc(s[1]) + '</p><ul>' +
+      s[2].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+  }).join('');
+  $('flow').innerHTML = t.steps.map(function (s, i) { return '<div><b>0' + (i + 1) + '</b><h4>' + esc(s[0]) + '</h4><p>' + esc(s[1]) + '</p></div>'; }).join('');
+  $('pitchList').innerHTML = t.pitch.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+  var areas = (LISTS.location || []).filter(function (o) { return o.v !== 'Other'; }).map(function (o) { return lang === 'ar' ? o.ar : o.v; });
+  $('areaList').innerHTML = areas.map(function (a) { return '<span>' + esc(a) + '</span>'; }).join('');
+  fillSelect('fService', LISTS.service); fillSelect('fLocation', LISTS.location); fillSelect('fProperty', LISTS.property);
+  var sel = $('fStyle'), keep = sel.value;
+  sel.innerHTML = '<option value="">' + esc(t.noStyle) + '</option>' + STYLES.map(function (s) {
+    return '<option value="' + s.id + '">' + esc(lang === 'ar' ? s.n_ar + ' · ' + s.n_en : s.n_en) + '</option>'; }).join('');
+  sel.value = keep;
+  paintChapters(); paintChips(); paintInfo(false); paintPicked();
+  lastStage = -1; onScroll();
 }
-
-if ('IntersectionObserver' in window) {
-  window.IO = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); window.IO.unobserve(e.target); } }); }, { threshold: .14 });
-}
-function bindTilt() {
-  if (!window.matchMedia('(pointer:fine)').matches) return;
-  document.querySelectorAll('.card').forEach(function (c) {
-    c.addEventListener('mousemove', function (e) {
-      var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      c.style.setProperty('--mx', (x * 100) + '%'); c.style.setProperty('--my', (y * 100) + '%');
-      c.style.transform = 'rotateY(' + ((x - .5) * 10) + 'deg) rotateX(' + ((.5 - y) * 8) + 'deg) translateY(-6px)';
-    });
-    c.addEventListener('mouseleave', function () { c.style.transform = ''; });
-  });
-}
-
-$('langBtn').addEventListener('click', function () { lang = lang === 'ar' ? 'en' : 'ar'; paint(); });
-paint();
-observe([].slice.call(document.querySelectorAll('.rv')));
-
-// In-page links: scroll inside the page (a plain #link would navigate the outer frame away).
-document.addEventListener('click', function (ev) {
-  var chip = ev.target.closest ? ev.target.closest('.chip') : null;
-  if (chip) {
-    styleKey = chip.getAttribute('data-style'); stylePicked = true;
-    document.querySelectorAll('.chip').forEach(function (c) { c.classList.toggle('on', c === chip); });
-    if (window.ROOM) window.ROOM.setStyle(styleKey);
-    paintPicked(); return;
-  }
-  var a = ev.target.closest ? ev.target.closest('a[href^="#"]') : null;
-  if (!a) return;
-  ev.preventDefault();
-  var target = document.getElementById(a.getAttribute('href').slice(1));
-  if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+$('langBtn').addEventListener('click', function () {
+  lang = lang === 'ar' ? 'en' : 'ar';
+  try { var u = new URL(location.href); if (lang === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang'); history.replaceState(null, '', u); } catch (e) {}
+  paint();
 });
+$('fStyle').addEventListener('change', function () { picked = !!this.value; if (this.value) showStyle(this.value, false); paintPicked(); });
 
-// scroll chrome
-var hdr = $('hdr'), bar = $('bar'), dock = $('dock'), SCROLL = 0;
-function onScroll() {
-  var y = window.pageYOffset || document.documentElement.scrollTop, h = document.documentElement.scrollHeight - window.innerHeight;
-  SCROLL = y;
-  hdr.classList.toggle('solid', y > 30);
-  bar.style.width = (h > 0 ? y / h * 100 : 0) + '%';
-  var c = $('contact').getBoundingClientRect();
-  dock.classList.toggle('show', y > window.innerHeight * .7 && c.top > window.innerHeight * .6);
-}
-window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
-if (window.matchMedia('(pointer:fine)').matches) {
-  var glow = $('glow');
-  window.addEventListener('mousemove', function (e) { glow.style.opacity = 1; glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px'; });
-}
-window.addEventListener('load', function () { setTimeout(function () { $('intro').classList.add('gone'); document.body.classList.add('ready'); if (window.ROOM) window.ROOM.build(); }, 1300); });
-setTimeout(function () { $('intro').classList.add('gone'); document.body.classList.add('ready'); if (window.ROOM) window.ROOM.build(); }, 4000);
-
-// ---------------------------------------------------------------- 3D room
-(function () {
-  if (!window.THREE) { $('stage').style.display = 'none'; return; }
-  var canvas = $('scene'), stage = $('stage'), renderer;
-  try { renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true }); } catch (e) { stage.style.display = 'none'; return; }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-  renderer.outputEncoding = THREE.sRGBEncoding;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
-  var scene = new THREE.Scene();
-  var camera = new THREE.PerspectiveCamera(32, 1, .1, 100);
-  var room = new THREE.Group(); scene.add(room);
-  var GOLD = 0xC9A24B;
-
-  var PAL = {
-    modern:  { wall: 0x2b2927, wall2: 0x242220, floor: 0x3b322a, sofa: 0x8d867a, cushion: 0xc9a24b, rug: 0x191817, wood: 0x141312, art: 0x40382e, chair: 0x5b5448, amb: .55, lamp: 1.5 },
-    classic: { wall: 0xe6dccb, wall2: 0xd9cdb8, floor: 0x86633f, sofa: 0x2f4a40, cushion: 0xd8b56a, rug: 0xcbb692, wood: 0x5a3b22, art: 0x7a2f2a, chair: 0x8a5a34, amb: .5, lamp: 1.0 },
-    minimal: { wall: 0xf3efe7, wall2: 0xe9e3d8, floor: 0xd5c9b6, sofa: 0xdcd5c8, cushion: 0xb9a37a, rug: 0xfaf8f3, wood: 0xc2ad8c, art: 0xbfb5a3, chair: 0xcfc6b6, amb: .55, lamp: .7 }
-  };
-  var mats = {}, target = PAL.modern, parts = [];
-  function mat(key, rough) { var m = new THREE.MeshStandardMaterial({ color: PAL.modern[key], roughness: rough === undefined ? .85 : rough, metalness: .02 }); mats[key] = m; return m; }
-  var M = { wall: mat('wall', .95), wall2: mat('wall2', .95), floor: mat('floor', .55), sofa: mat('sofa', .9), cushion: mat('cushion', .8), rug: mat('rug', 1), wood: mat('wood', .45), art: mat('art', .7), chair: mat('chair', .9) };
-  var goldM = new THREE.MeshStandardMaterial({ color: GOLD, roughness: .3, metalness: .85 });
-  var glowM = new THREE.MeshBasicMaterial({ color: 0xffe2a8 });
-  var paneM = new THREE.MeshBasicMaterial({ color: 0xfff1d6, transparent: true, opacity: .85 });
-
-  function box(w, h, d, m, x, y, z, opt) {
-    var g = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
-    g.position.set(x, y, z); g.castShadow = !(opt && opt.noCast); g.receiveShadow = true;
-    return g;
-  }
-  function piece(delay) { var g = new THREE.Group(); g.userData = { delay: delay, t: 0 }; g.scale.set(1, .001, 1); g.visible = false; room.add(g); parts.push(g); return g; }
-  function edges(mesh, op) {
-    var l = new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry), new THREE.LineBasicMaterial({ color: GOLD, transparent: true, opacity: op || .35 }));
-    l.position.copy(mesh.position); l.rotation.copy(mesh.rotation); return l;
-  }
-
-  // shell
-  var floor = box(6, .12, 6, M.floor, 0, -.06, 0, { noCast: true }); room.add(floor); room.add(edges(floor, .5));
-  var back = box(6, 3.2, .12, M.wall, 0, 1.6, -3.06, { noCast: true }); room.add(back); room.add(edges(back, .5));
-  var side = box(.12, 3.2, 6, M.wall2, -3.06, 1.6, 0, { noCast: true }); room.add(side); room.add(edges(side, .5));
-  room.add(box(6, .09, .03, goldM, 0, .045, -2.98, { noCast: true })); room.add(box(.03, .09, 6, goldM, -2.98, .045, 0, { noCast: true }));
-
-  var p;
-  p = piece(.1); p.add(box(3.4, .02, 2.4, M.rug, .3, .012, .2, { noCast: true }));
-  p = piece(.3); // sofa
-  p.add(box(2.7, .42, 1, M.sofa, .3, .3, -2.2)); p.add(box(2.7, .62, .26, M.sofa, .3, .78, -2.58));
-  p.add(box(.26, .66, 1, M.sofa, -1.18, .46, -2.2)); p.add(box(.26, .66, 1, M.sofa, 1.78, .46, -2.2));
-  p.add(box(1.02, .16, .72, M.sofa, -.36, .58, -2.12)); p.add(box(1.02, .16, .72, M.sofa, .96, .58, -2.12));
-  var c1 = box(.46, .46, .14, M.cushion, -.7, .9, -2.34); c1.rotation.x = -.25; p.add(c1);
-  var c2 = box(.46, .46, .14, M.art, 1.3, .9, -2.34); c2.rotation.x = -.25; p.add(c2);
-  p.add(box(.06, .1, .06, goldM, -1.1, .05, -1.8)); p.add(box(.06, .1, .06, goldM, 1.7, .05, -1.8));
-  p = piece(.55); // coffee table
-  p.add(box(1.3, .05, .72, M.wood, .3, .42, -.2)); p.add(box(1.1, .03, .56, goldM, .3, .2, -.2));
-  [[-.3, -.5], [.9, -.5], [-.3, .1], [.9, .1]].forEach(function (q) { p.add(box(.03, .42, .03, goldM, q[0], .21, q[1])); });
-  p.add(box(.3, .04, .22, M.art, .1, .47, -.25)); var vase = new THREE.Mesh(new THREE.CylinderGeometry(.05, .08, .24, 20), goldM); vase.position.set(.62, .57, -.12); vase.castShadow = true; p.add(vase);
-  p = piece(.75); // armchair
-  var ch = new THREE.Group(); ch.add(box(.9, .4, .9, M.chair, 0, .3, 0)); ch.add(box(.9, .6, .2, M.chair, 0, .76, -.36)); ch.add(box(.16, .5, .9, M.chair, -.38, .5, 0)); ch.add(box(.16, .5, .9, M.chair, .38, .5, 0));
-  ch.position.set(-1.95, 0, .35); ch.rotation.y = 1.0; p.add(ch);
-  p = piece(.95); // floor lamp
-  var pole = new THREE.Mesh(new THREE.CylinderGeometry(.018, .018, 1.7, 12), goldM); pole.position.set(2.25, .85, -2.35); p.add(pole);
-  var base = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, .03, 28), goldM); base.position.set(2.25, .015, -2.35); p.add(base);
-  var shade = new THREE.Mesh(new THREE.CylinderGeometry(.16, .28, .36, 28, 1, true), new THREE.MeshStandardMaterial({ color: 0xf2e3c0, emissive: 0xffd58a, emissiveIntensity: .7, side: THREE.DoubleSide, roughness: .9 })); shade.position.set(2.25, 1.78, -2.35); p.add(shade);
-  var lamp = new THREE.PointLight(0xffc878, 1.5, 7, 2); lamp.position.set(2.25, 1.7, -2.3); p.add(lamp);
-  p = piece(1.1); // wall art
-  [[-1.0, 1.0, .8], [.1, .7, 1.1], [1.05, 1.0, .8]].forEach(function (a, i) {
-    p.add(box(a[1], a[2], .04, i === 1 ? M.cushion : M.art, a[0] + .3, 2.05, -2.97, { noCast: true }));
-    p.add(box(a[1] + .08, a[2] + .08, .02, goldM, a[0] + .3, 2.05, -2.99, { noCast: true }));
-  });
-  p = piece(1.25); // window on the side wall
-  p.add(box(.02, 1.7, 2.0, paneM, -2.98, 1.65, .7, { noCast: true }));
-  p.add(box(.05, 1.8, .05, goldM, -2.96, 1.65, -.32, { noCast: true })); p.add(box(.05, 1.8, .05, goldM, -2.96, 1.65, 1.72, { noCast: true })); p.add(box(.05, 1.8, .05, goldM, -2.96, 1.65, .7, { noCast: true }));
-  p.add(box(.05, .05, 2.1, goldM, -2.96, 2.55, .7, { noCast: true })); p.add(box(.05, .05, 2.1, goldM, -2.96, .76, .7, { noCast: true }));
-  p = piece(1.4); // pendants
-  [[-.1, 2.35], [.3, 2.15], [.7, 2.4]].forEach(function (q) {
-    var w = new THREE.Mesh(new THREE.CylinderGeometry(.004, .004, 3.2 - q[1], 6), goldM); w.position.set(q[0], (3.2 + q[1]) / 2, -.2); p.add(w);
-    var s = new THREE.Mesh(new THREE.SphereGeometry(.09, 24, 16), glowM); s.position.set(q[0], q[1], -.2); p.add(s);
-  });
-  p = piece(1.55); // plant
-  var pot = new THREE.Mesh(new THREE.CylinderGeometry(.2, .15, .42, 24), M.wood); pot.position.set(-2.35, .21, -2.35); pot.castShadow = true; p.add(pot);
-  var leafM = new THREE.MeshStandardMaterial({ color: 0x4d6b4a, roughness: .9, flatShading: true });
-  [[0, .95, 0, .42], [.16, .7, .1, .3], [-.14, .72, -.08, .28]].forEach(function (q) { var l = new THREE.Mesh(new THREE.IcosahedronGeometry(q[3], 0), leafM); l.position.set(-2.35 + q[0], q[1], -2.35 + q[2]); l.castShadow = true; p.add(l); });
-
-  // light
-  var amb = new THREE.AmbientLight(0xfff3df, .55); scene.add(amb);
-  var sun = new THREE.DirectionalLight(0xfff0d8, .9); sun.position.set(5, 8, 6); sun.castShadow = true;
-  sun.shadow.mapSize.set(1024, 1024); sun.shadow.camera.left = -6; sun.shadow.camera.right = 6; sun.shadow.camera.top = 6; sun.shadow.camera.bottom = -6; sun.shadow.bias = -.0006; scene.add(sun);
-  var rim = new THREE.DirectionalLight(GOLD, .35); rim.position.set(-6, 3, 6); scene.add(rim);
-
-  room.position.y = -1.25;
-  var BASE = -Math.PI / 4, rotY = BASE, rotX = 0, tRotY = BASE, tRotX = 0, dragging = false, lastX = 0, lastY = 0, idle = 0, built = false, clock = new THREE.Clock();
-  var still = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-
-  function size() {
-    var w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return;
-    renderer.setSize(w, h, false); camera.aspect = w / h;
-    var dist = w / h < .95 ? 17.5 : 14.2; camera.position.set(0, 5.4, dist); camera.lookAt(0, .25, 0); camera.updateProjectionMatrix();
-  }
-  window.addEventListener('resize', size); size();
-
-  canvas.addEventListener('pointerdown', function (e) { dragging = true; lastX = e.clientX; lastY = e.clientY; idle = 0; try { canvas.setPointerCapture(e.pointerId); } catch (x) {} });
-  canvas.addEventListener('pointermove', function (e) {
-    if (!dragging) return;
-    tRotY += (e.clientX - lastX) * .008; tRotX += (e.clientY - lastY) * .003;
-    tRotY = Math.max(BASE - .75, Math.min(BASE + .75, tRotY)); tRotX = Math.max(-.12, Math.min(.22, tRotX));
-    lastX = e.clientX; lastY = e.clientY; idle = 0;
-  });
-  function up() { dragging = false; }
-  canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up); canvas.addEventListener('pointerleave', up);
-
-  function ease(t) { return 1 - Math.pow(1 - t, 4); }
-  function frame() {
-    requestAnimationFrame(frame);
-    var dt = Math.min(clock.getDelta(), .05);
-    if (built) parts.forEach(function (g) {
-      if (g.userData.t >= 1) return;
-      g.userData.delay -= dt; if (g.userData.delay > 0) return;
-      g.visible = true; g.userData.t = Math.min(1, g.userData.t + dt / .9);
-      g.scale.y = Math.max(.001, ease(g.userData.t));
-    });
-    idle += dt;
-    if (!dragging && idle > 2.5 && !still) tRotY = BASE + Math.sin((idle - 2.5) * .25) * .32 + (tRotY - BASE) * .0;
-    rotY += (tRotY - rotY) * .07; rotX += (tRotX - rotX) * .07;
-    var k = Math.min(1, SCROLL / (window.innerHeight || 800));
-    room.rotation.y = rotY + k * .35; room.rotation.x = rotX; room.position.y = -1.25 - k * .5;
-    Object.keys(mats).forEach(function (key) { mats[key].color.lerp(new THREE.Color(target[key]), .06); });
-    amb.intensity += (target.amb - amb.intensity) * .06; lamp.intensity += (target.lamp - lamp.intensity) * .06;
-    renderer.render(scene, camera);
-  }
-  frame();
-  window.ROOM = {
-    setStyle: function (k) { if (PAL[k]) target = PAL[k]; idle = 0; },
-    build: function () { built = true; size(); }
-  };
-})();
-
+/* ================================================================ form */
 $('leadForm').addEventListener('submit', function (ev) {
   ev.preventDefault();
   var t = T[lang], err = $('fErr'), btn = $('fSend');
   var name = $('fName').value.trim(), phone = $('fPhone').value.replace(/[^\d+]/g, '');
-  err.textContent = '';
+  err.textContent = ''; $('fNote').style.display = 'none';
   if (name.length < 2) { err.textContent = t.errName; $('fName').focus(); return; }
   if (phone.replace(/\D/g, '').length < 10) { err.textContent = t.errPhone; $('fPhone').focus(); return; }
-  var msg = $('fMsg').value.trim();
-  if (stylePicked) msg = (msg ? msg + ' | ' : '') + 'Preferred style: ' + T.en.styles[styleKey];
+  var msg = $('fMsg').value.trim(), st = $('fStyle').value;
+  if (st) msg = (msg ? msg + ' | ' : '') + 'Preferred style: ' + styleById(st).n_en;
   var data = { name: name, phone: phone, service: $('fService').value, location: $('fLocation').value,
                property_type: $('fProperty').value, area: $('fArea').value, message: msg, website: $('fWeb').value };
   Object.keys(BOOT.utm || {}).forEach(function (k) { data[k] = BOOT.utm[k]; });
+  if (!LIVE) { $('fNote').textContent = t.preview; $('fNote').style.display = 'block'; return; }
   btn.disabled = true; btn.textContent = t.sending;
   function fail(m) { err.textContent = m || t.errSend; btn.disabled = false; btn.textContent = t.fSend; }
   data.site_key = SITE_KEY;
@@ -615,20 +731,38 @@ $('leadForm').addEventListener('submit', function (ev) {
     .then(function (res) { return res.json(); })
     .then(function (r) {
       if (r && r.ok) {
-        $('formBody').innerHTML = '<div class="done"><div class="tick">✓</div><h3>' + esc(t.doneTitle) + '</h3><p>' + esc(t.doneBody) + '</p></div>';
+        $('formBody').innerHTML = '<div class="sent"><div class="tick">✓</div><h3>' + esc(t.doneTitle) + '</h3><p>' + esc(t.doneBody) + '</p></div>';
       } else { fail(r && r.code === 'VALIDATION' ? t.errPhone : t.errSend); }
     })
     .catch(function () { fail(); });
 });
-
-(function refreshLists() {
+function refreshLists() {
+  if (!LIVE) return;
   fetch(EXEC_URL + '?p=lists').then(function (r) { return r.json(); }).then(function (d) {
     if (!d || !d.ok || !d.lists) return;
-    BOOT.lists = d.lists;
-    fillSelect('fService', d.lists.service); fillSelect('fLocation', d.lists.location); fillSelect('fProperty', d.lists.property);
-    var areas = (d.lists.location || []).map(function (o) { return lang === 'ar' ? o.ar : o.v; });
-    if (areas.length) $('areaList').innerHTML = areas.slice(0, 14).map(function (a) { return '<span>' + esc(a) + '</span>'; }).join('');
+    LISTS = d.lists; paint();
   }).catch(function () {});
+}
+
+/* ================================================================ boot */
+(function () {
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
+  paint();
+  document.querySelectorAll('.rv').forEach(function (n) { io.observe(n); });
+  initViewer();
+  var started = performance.now(), firstDone = false;
+  function hideLoader() { if (!$('loader').classList.contains('out')) $('loader').classList.add('out'); }
+  addEventListener('seqprogress', function (e) {
+    var k = Math.min(1, e.detail / 0.25);
+    $('ldBar').style.width = Math.round(k * 100) + '%'; $('ldPct').textContent = Math.round(k * 100) + '%';
+    if (k >= 1) hideLoader();
+  });
+  SEQ.init(function () { firstDone = true; setTimeout(hideLoader, 2500); });
+  setTimeout(hideLoader, 6000);
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  refreshLists();
 })();
 </script>
 </body>
