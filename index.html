@@ -85,8 +85,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .chap.on{pointer-events:auto}
 .chap .eb{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.18em;color:var(--gold);margin-bottom:18px;font-weight:500}
 .chap .eb:before{content:"";width:34px;height:1px;background:var(--gold)}
-.chap h2{font-weight:900;font-size:clamp(44px,8.2vw,124px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
-html[lang=en] .chap h2{font-weight:800;letter-spacing:-.025em;text-transform:uppercase;font-size:clamp(40px,7.4vw,112px)}
+.chap h2{font-weight:900;font-size:clamp(40px,min(8.2vw,12.5vh),124px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+html[lang=en] .chap h2{font-weight:800;letter-spacing:-.025em;text-transform:uppercase;font-size:clamp(36px,min(7.4vw,11.5vh),112px)}
 .chap h2 b{color:var(--gold);font-weight:inherit;display:inline-block}
 .chap h2 .w{display:inline-block;will-change:transform,opacity}
 .chap p{margin-top:18px;font-size:clamp(16px,1.6vw,20px);color:var(--mute);max-width:560px;font-weight:400}
@@ -238,6 +238,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .flow{grid-template-columns:1fr}
   footer{padding-bottom:120px}
 }
+@media (max-height:700px){.cue{display:none}.chap{bottom:84px}.chap p{margin-top:10px}}
 @media (prefers-reduced-motion:reduce){.grain,.marq div,.cue s{animation:none}}
 </style>
 </head>
